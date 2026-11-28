@@ -1954,8 +1954,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/external-settings.ts",
-      "sha256": "c462508b52670832d1afffa1d46be86d97697ee410a182646fd33e53c1c7a2dd",
-      "bytes": 19425
+      "sha256": "cf323b08faecced5e34a875893fedc1c587ba8983bc69685374b7f72bba41406",
+      "bytes": 19552
     },
     {
       "path": "src/瓦罗兰/运行/generation/SILLYTAVERN-LICENSE.txt",
@@ -2024,13 +2024,13 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "4413b87a6ec91b79621a95022290ccb48ae3d8cbbb9b753cc29629ba212c19e2",
-      "bytes": 198976
+      "sha256": "561c884f77e734432b8a3602570f06f3dbe7736c0c2aba1802dc874af62e3669",
+      "bytes": 199134
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",
-      "sha256": "f53111220beb5ccada357c53b3a02ed89a363d16a744c0b3c809ea42c6f6742c",
-      "bytes": 36057
+      "sha256": "7168bfb6faf5bcfea14b6de11acef881414c41a54c3e95111130b869e25e418d",
+      "bytes": 38132
     },
     {
       "path": "src/瓦罗兰/运行/map.ts",

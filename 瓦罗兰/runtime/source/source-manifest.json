@@ -1894,8 +1894,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/character-read.ts",
-      "sha256": "b21fa56f4c952fb2639dc43a0b4c2898a67d1133d564bfc8f2eb716b4045893a",
-      "bytes": 6648
+      "sha256": "b7006ab009c9db8c6ecc2f9f5665f0fc21eb55353cef4d841c06849fe25a3a70",
+      "bytes": 7456
     },
     {
       "path": "src/瓦罗兰/运行/character-roster.ts",

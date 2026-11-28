@@ -2024,8 +2024,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "60bec166ff5ccf1d8b21fd9bfcc12f59bf46766e59e085e20e427b1024d47c6d",
-      "bytes": 197698
+      "sha256": "ee7227f80ce4c36fc808fb922c59bb26cf6d9ab7cd61dc4bd3d6cb5eda0b3e01",
+      "bytes": 197830
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",

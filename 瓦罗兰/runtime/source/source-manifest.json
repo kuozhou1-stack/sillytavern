@@ -1914,8 +1914,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/chat-persistence.ts",
-      "sha256": "0ee2a14ab566eb68d9ab28f645f6c26b0e5b073a4ea8a112e80183ddce679fba",
-      "bytes": 10513
+      "sha256": "568e5539cf50145201b7c1b448cafb1dd9528490de5552d296bd48bc0182af71",
+      "bytes": 11725
     },
     {
       "path": "src/瓦罗兰/运行/commissions.ts",
@@ -1934,8 +1934,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/core.ts",
-      "sha256": "e1c3f1dfa03de3335f2a7579ddf64b82edc2efed8c06bc9f3fa835e00db2981f",
-      "bytes": 11366
+      "sha256": "8b0f22b8d46f48978125a1a0e6cc97e52b5170ff270d05024a6372bba53d1457",
+      "bytes": 10770
     },
     {
       "path": "src/瓦罗兰/运行/creation.ts",
@@ -2024,8 +2024,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "ee7227f80ce4c36fc808fb922c59bb26cf6d9ab7cd61dc4bd3d6cb5eda0b3e01",
-      "bytes": 197830
+      "sha256": "5f3350c95989d07b785995a5ebab1c9676fb0a2d9e0615845f6b17b719c40074",
+      "bytes": 200100
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",

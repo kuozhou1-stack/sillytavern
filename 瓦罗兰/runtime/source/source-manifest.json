@@ -284,8 +284,8 @@
     },
     {
       "path": "src/瓦罗兰/世界书/变量/变量更新规则.yaml",
-      "sha256": "7ea36f4bc02f20df7826aa34a5b58dc17a06a44773104a841a68b1bad49e88d2",
-      "bytes": 30563
+      "sha256": "7332197b4e0e1383ea3384d7eab4e1a3437925e0f44726c5b0ba3b3b30fba778",
+      "bytes": 30898
     },
     {
       "path": "src/瓦罗兰/世界书/变量/变量输出格式.yaml",
@@ -1499,8 +1499,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/phone/apps/MapApp.vue",
-      "sha256": "36b54698c7a751758561f931c8931a9256533196b4abc04a24e6d2cf1281eaa9",
-      "bytes": 51237
+      "sha256": "7c3bc2812a3570fc88f9c920228c3ce105f779df3e8eabc64e3491b2988047cb",
+      "bytes": 56522
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/phone/apps/MapBaseLayer.vue",
@@ -1511,6 +1511,11 @@
       "path": "src/瓦罗兰/界面/桌面端/components/phone/apps/PhoneSettingsApp.vue",
       "sha256": "d15ac526ca2052bb7f51f7a42856d4e33a0648a394de6106d35083b4a0e1a804",
       "bytes": 14459
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/components/phone/apps/TreeGateIcon.vue",
+      "sha256": "0a9403780f56de291b14150eeab71766f0e8a780c03c7f90ef55eb50ec881a51",
+      "bytes": 785
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/phone/apps/XingshengApp.vue",
@@ -1534,8 +1539,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/player/TabGoals.vue",
-      "sha256": "45cae9109f791c3b9b5b2b371cf9d1126213cefa928cb8c59152c4b545fe18b3",
-      "bytes": 11298
+      "sha256": "098a67a742678649faaf4846182559dbbc0ca746b7ee6c1117c859be23f5ce2f",
+      "bytes": 11309
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/player/TabInfo.vue",
@@ -1544,8 +1549,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/player/TabItems.vue",
-      "sha256": "d6fbc0d1e334a79fa65e0b25547fd7e5105fe64404852660065c51d715f44a53",
-      "bytes": 10723
+      "sha256": "394119b508d8d4199e02b9f89a11cecc07959dba6470e771a9c8897481bc4a1a",
+      "bytes": 10872
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/player/TabRecords.vue",
@@ -1569,8 +1574,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/settings/ExtraApiForm.vue",
-      "sha256": "3723d39c0b2964efda92e6e2e8768b7a88314460a9bd9fe0dfe8c2ea619742f0",
-      "bytes": 31300
+      "sha256": "3940cd0c25a113020bed63185a8ba518a882440932c0a53629dc4c133777373f",
+      "bytes": 32169
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/settings/RosterAutoPanel.vue",
@@ -1589,8 +1594,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/settings/TabAtmosphere.vue",
-      "sha256": "f212681106def28b84495bcecfc46a9a2cadd498ec5e6f5da35f390987b95481",
-      "bytes": 5184
+      "sha256": "2df1bb59dcb405f6e679e626cc488585aeb0588d0b9001583393c7c3c2a497d3",
+      "bytes": 5426
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/settings/TabCharacterRoster.vue",
@@ -1619,8 +1624,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/settings/WorldInformationQuota.vue",
-      "sha256": "dc9749409e30398852bc1ea0e51b986e25de3b4a268f6067b8af1ab00a542bc9",
-      "bytes": 3936
+      "sha256": "d987d6c8a895da3eed8b594a3192d6d16e5953476de4aa02c739ef9e1023dcb2",
+      "bytes": 4330
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/shared/CharacterAvatar.vue",
@@ -1659,8 +1664,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/system/SystemDataDrawer.vue",
-      "sha256": "a1da1a2920562059d20fe5f43587a443d57b8b3c0fb53e310650c816607de98e",
-      "bytes": 10578
+      "sha256": "c183c932ada0da27753dcffa961eeefa311e10ab75bc4c0edf14c289c4d8e9c7",
+      "bytes": 10916
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/world/WorldBar.vue",
@@ -1669,8 +1674,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/world/WorldDetailModal.vue",
-      "sha256": "2cb3a99dfb1f79375bafb59db9178d48ab4d9f6d5aafec3e6b273eecd9ba53c5",
-      "bytes": 23709
+      "sha256": "ba62baed20f8ce16e80c45505baae650ff9ed083aad27650bb1c7c00be88502f",
+      "bytes": 23865
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/index.html",
@@ -1754,13 +1759,13 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/map-layout.ts",
-      "sha256": "a632107696c5424490b01f032cdc59c5ce5b2f3f0630bdd4c073fb835a6d16ed",
-      "bytes": 8553
+      "sha256": "745e5a04b05bd43d868b8cb6428395a1ad8b8d995e7aabc53e08a9aa6fa8a0a4",
+      "bytes": 8545
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/map-reflections.ts",
-      "sha256": "f7a6dc902e791078897b315d5be9da39efeea0cbf4a77ce67196d8b6edf5767d",
-      "bytes": 3202
+      "sha256": "64d0eb26d52d698a0f938c879138451b04fd43e9f670a1272eb32f56f3f4ea18",
+      "bytes": 4596
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/message-display.ts",
@@ -1853,6 +1858,11 @@
       "bytes": 2396
     },
     {
+      "path": "src/瓦罗兰/运行/bandle-map.ts",
+      "sha256": "66fcb1fbb049ccd16e6fc521328c0af9730cc07c0f16d9ceef54d09c6382f94c",
+      "bytes": 1828
+    },
+    {
       "path": "src/瓦罗兰/运行/bridge.ts",
       "sha256": "2d0d1964873b6106df66894147fdd0b3739585bdd275d67627f385c5535e89ba",
       "bytes": 7179
@@ -1884,8 +1894,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/character-read.ts",
-      "sha256": "3f43bffb0907e7c6f59a6cbd1d9be00fd82639610b7a3813fdea418d37fa31d8",
-      "bytes": 5927
+      "sha256": "b21fa56f4c952fb2639dc43a0b4c2898a67d1133d564bfc8f2eb716b4045893a",
+      "bytes": 6648
     },
     {
       "path": "src/瓦罗兰/运行/character-roster.ts",
@@ -1909,8 +1919,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/commissions.ts",
-      "sha256": "c3fc9f938c1d8ba569354c20f340eaa8420dfcd2087876c5d6a06b91153dc6a8",
-      "bytes": 2269
+      "sha256": "cf5d9d464c627684bda81cc51fd67c0ed5876f9da676a0eb2dbea49dada2f6f1",
+      "bytes": 2422
     },
     {
       "path": "src/瓦罗兰/运行/commit-replay.ts",
@@ -2043,6 +2053,11 @@
       "bytes": 7122
     },
     {
+      "path": "src/瓦罗兰/运行/model-list.ts",
+      "sha256": "107f9d8354825d17509fbd8baf2fa96d25a1d5b8366a9140bb87284e70be17c6",
+      "bytes": 1386
+    },
+    {
       "path": "src/瓦罗兰/运行/model-phone-patch.ts",
       "sha256": "9a05b504dcd81bd8dba02de7d65284f0f0d333b8c0534f6f25374476d389dbc3",
       "bytes": 1628
@@ -2064,8 +2079,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/novel-system.ts",
-      "sha256": "214d62f846bf30033f06119974c4082dc70d97dbfbe1a35099d3fd26a3f7f75d",
-      "bytes": 16690
+      "sha256": "18ca0037e74fab36bcdc63125e5112feb9f41c933f3c81e508fdae8528a49bce",
+      "bytes": 17435
     },
     {
       "path": "src/瓦罗兰/运行/opening.ts",
@@ -2119,8 +2134,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/prompt-context.ts",
-      "sha256": "065a4fc7d78b49e0282c7ccfbff39cc71e00658feb7de44032b5c0b82b7253e8",
-      "bytes": 20738
+      "sha256": "d747fb8b0ecf0482808d6fa765c492254cbcfe9ffa5384a254ba104bcf8b6623",
+      "bytes": 20808
     },
     {
       "path": "src/瓦罗兰/运行/prompts.ts",
@@ -2169,8 +2184,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/story-backup.ts",
-      "sha256": "0f204aa53961f88d872e51c1a520e41e9ac0ae4e5713f76417e74057daabd6c4",
-      "bytes": 3680
+      "sha256": "e8baee185e5ea468fb0bca4f4f3d1243295ef648136f2467b826351d6842cdb8",
+      "bytes": 4134
     },
     {
       "path": "src/瓦罗兰/运行/tasks.ts",

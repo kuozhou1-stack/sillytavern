@@ -2139,8 +2139,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/prompts.ts",
-      "sha256": "19086b8a08e65b749f815b17e087b98393ee69e68eb3e6f3566053a7f8aaed1a",
-      "bytes": 4124
+      "sha256": "adb6dbc0ad97f35ac5976e8c7b7d21d787d0212960a27245419a4d73c9020912",
+      "bytes": 4655
     },
     {
       "path": "src/瓦罗兰/运行/public-landmarks.json",

@@ -1879,8 +1879,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/character-activity.ts",
-      "sha256": "3850ea4f032bae5ff09910953f3387e149e7ca49379e4195ebb3a2cc5ef68ba5",
-      "bytes": 7167
+      "sha256": "89b12380059abbf7fd45b1aa6e7c8ca435dd3e38dbf95c8f9c78b6f448fa19e1",
+      "bytes": 8737
     },
     {
       "path": "src/瓦罗兰/运行/character-identity.ts",
@@ -2024,8 +2024,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "aff4463093211fd7d40bc33cf4a65aed50be0cd980b347f177c4511d8c3c8f27",
-      "bytes": 201042
+      "sha256": "595fb078c0362356525f49fdf9b68f8214f7627783a33d1fa0db7fc458a622f9",
+      "bytes": 201155
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",
@@ -2139,8 +2139,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/prompts.ts",
-      "sha256": "39f0b1d26782199d38466204c7f121901a738b6b18ce7ec15718af441cfea562",
-      "bytes": 5075
+      "sha256": "b9ed1b3e730870788a8378b180a7b79b45604d517e908bf103455497396e7946",
+      "bytes": 5680
     },
     {
       "path": "src/瓦罗兰/运行/public-landmarks.json",

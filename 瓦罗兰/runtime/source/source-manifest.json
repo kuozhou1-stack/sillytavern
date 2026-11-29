@@ -1874,8 +1874,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/browser-lock.ts",
-      "sha256": "bf9759c8bf0f05a87bbc3679aa20729fab8dab4f3931728fb40849eb81ec29f6",
-      "bytes": 5347
+      "sha256": "b67e512dfd43cb3673e03aa2a3153d74c95eeeb4ceba8a5c38073bc7448d17de",
+      "bytes": 7419
     },
     {
       "path": "src/瓦罗兰/运行/character-activity.ts",
@@ -1914,8 +1914,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/chat-persistence.ts",
-      "sha256": "568e5539cf50145201b7c1b448cafb1dd9528490de5552d296bd48bc0182af71",
-      "bytes": 11725
+      "sha256": "5d359b26f81ae2f38d968e3e6737f8a6540d5d57a9361a6b181cb41bd5ffb7bf",
+      "bytes": 12683
     },
     {
       "path": "src/瓦罗兰/运行/commissions.ts",
@@ -2024,8 +2024,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "bd3e596d67ef52a927b44cb897330344fda71bbe78c714edf90bb11e8c8c6213",
-      "bytes": 199211
+      "sha256": "aff4463093211fd7d40bc33cf4a65aed50be0cd980b347f177c4511d8c3c8f27",
+      "bytes": 201042
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",
@@ -2074,13 +2074,13 @@
     },
     {
       "path": "src/瓦罗兰/运行/novel-refresh.ts",
-      "sha256": "c028e10a4b6ef0f55264a34d07cb68511e25be2b4fa899f3c21d3ae789455a95",
-      "bytes": 14329
+      "sha256": "720bf087f6ab1133d007f99970ee74ec05205291e16db504637dc171d551e586",
+      "bytes": 15461
     },
     {
       "path": "src/瓦罗兰/运行/novel-system.ts",
-      "sha256": "18ca0037e74fab36bcdc63125e5112feb9f41c933f3c81e508fdae8528a49bce",
-      "bytes": 17435
+      "sha256": "6956378d80d718cfc21d1e45d13cfc7f5f157b65e2bac4be39c1c1783964db16",
+      "bytes": 17874
     },
     {
       "path": "src/瓦罗兰/运行/opening.ts",
@@ -2134,8 +2134,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/prompt-context.ts",
-      "sha256": "d747fb8b0ecf0482808d6fa765c492254cbcfe9ffa5384a254ba104bcf8b6623",
-      "bytes": 20808
+      "sha256": "bc35cdcde8e96e7b204e9fb989a248ae7bb1a0847ed8d08cb0f5638a7bca3862",
+      "bytes": 21528
     },
     {
       "path": "src/瓦罗兰/运行/prompts.ts",

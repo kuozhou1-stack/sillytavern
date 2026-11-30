@@ -1939,8 +1939,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/chat-persistence.ts",
-      "sha256": "5d359b26f81ae2f38d968e3e6737f8a6540d5d57a9361a6b181cb41bd5ffb7bf",
-      "bytes": 12683
+      "sha256": "0eb7928875869e189a5f2b623b1697c9e23b9f5cb4fa37f2ccfee222f76d350c",
+      "bytes": 13042
     },
     {
       "path": "src/瓦罗兰/运行/commissions.ts",
@@ -2079,8 +2079,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/model-list.ts",
-      "sha256": "107f9d8354825d17509fbd8baf2fa96d25a1d5b8366a9140bb87284e70be17c6",
-      "bytes": 1386
+      "sha256": "9eb835d0d9592d773f67ad4e5bcb47ef76c6708275e4738ff6f3d6df2328de1f",
+      "bytes": 1401
     },
     {
       "path": "src/瓦罗兰/运行/model-phone-patch.ts",
@@ -2189,8 +2189,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/settings.ts",
-      "sha256": "cf8001b0b49225da09df2066683d7e9dd3d030f98359b4682aa9aec6cc6394ca",
-      "bytes": 15725
+      "sha256": "6a31874111109680a46250b8ebbf709610bf35e20639c4a7bd9bf270642bf04a",
+      "bytes": 15738
     },
     {
       "path": "src/瓦罗兰/运行/settlement.ts",
@@ -2199,8 +2199,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/shared-preferences.ts",
-      "sha256": "dbb4f1a953dd5a4bb7f3b7b0f6918f6e6f1336c624ceeeb64a3337f444491c82",
-      "bytes": 2343
+      "sha256": "7ebd56b9b12b542326258dc7d4d8bc0ecf89d80aede537c50ac49588df0776e2",
+      "bytes": 2548
     },
     {
       "path": "src/瓦罗兰/运行/source-context.ts",
@@ -2209,13 +2209,18 @@
     },
     {
       "path": "src/瓦罗兰/运行/story-backup.ts",
-      "sha256": "e8baee185e5ea468fb0bca4f4f3d1243295ef648136f2467b826351d6842cdb8",
-      "bytes": 4134
+      "sha256": "8a8ea08c8a394e372fcf524c8972c74ce2f2e0e9bdaa2adc7c28158f9fa5eb25",
+      "bytes": 4148
     },
     {
       "path": "src/瓦罗兰/运行/tasks.ts",
       "sha256": "c18ccc16be5097c0069f4d54a259359fe20c16f99fe72b10a7bb747a2cd96990",
       "bytes": 6954
+    },
+    {
+      "path": "src/瓦罗兰/运行/tavern-fetch.ts",
+      "sha256": "5544fdea344bc86418a390a6bc296443c34a75ed1ed0c9efb8ef5a098a849f51",
+      "bytes": 408
     },
     {
       "path": "src/瓦罗兰/运行/update-receipt.ts",

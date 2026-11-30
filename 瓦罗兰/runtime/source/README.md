@@ -7,7 +7,7 @@
 使用已验证的 pnpm 11.6.0，解压后在根目录执行 pnpm install --frozen-lockfile，然后执行以下命令。Node.js 应支持 TypeScript 类型擦除及 fs.globSync，与当前构建环境相同的版本为 v24.16.0。构建前按 source-manifest.json 的 externalAssets，从各条目的 url 下载独立地图与角色头像，放到 path 指定的相对路径，并核对 SHA-256。
 
 ```powershell
-node src/瓦罗兰/工具/构建.mjs --release --output=src/瓦罗兰/发布/重建/dist/瓦罗兰 --catalog-url=https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%A7%92%E8%89%B2%E8%B5%84%E6%BA%90/index.json
+node src/瓦罗兰/工具/构建.mjs --release --output=src/瓦罗兰/发布/重建/dist/瓦罗兰 --catalog-url=https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%A7%92%E8%89%B2%E8%B5%84%E6%BA%90/index.json
 ```
 
 ## 来源与许可

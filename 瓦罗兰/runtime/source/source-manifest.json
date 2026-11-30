@@ -1249,8 +1249,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/App.vue",
-      "sha256": "df8da630855261e212da2aaf0ca2112c621417559481d40d9815be477495e1e4",
-      "bytes": 36014
+      "sha256": "b28b417223c6b646d058c12390690aab0aa00abc61b75db961a7eabc112e3e5c",
+      "bytes": 37788
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/RecordDetails.vue",
@@ -1394,8 +1394,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/creation/CreationView.vue",
-      "sha256": "8d6e52342b9ace9e7e774a3734f91dfad49d9964d1d8a69d534fe5997eaf74fc",
-      "bytes": 34665
+      "sha256": "ff3232d758e0479628678470ca45ad5c48db49d1c241b619bfaf775d93b042cf",
+      "bytes": 34872
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/creation/StepCreationReview.vue",
@@ -1434,8 +1434,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/icons/SvgIcon.vue",
-      "sha256": "6993a65b7bee4f19da6230f8163c817e77fb53a1b87fa3d688559462dd15e336",
-      "bytes": 12706
+      "sha256": "c0fb9352e3e7c76e16658a6e409457bd6f50118c58b3ebe5612a038a82be10b0",
+      "bytes": 12856
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/novel-system/CoinLedger.vue",
@@ -1643,6 +1643,11 @@
       "bytes": 5173
     },
     {
+      "path": "src/瓦罗兰/界面/桌面端/components/shared/FullscreenButton.vue",
+      "sha256": "5cbb20340a275d1ff3d190783890e949bdc240dde08ec209bf77874ba6bf6218",
+      "bytes": 720
+    },
+    {
       "path": "src/瓦罗兰/界面/桌面端/components/shared/OccupationTags.vue",
       "sha256": "babff61eff2476c4b9eb74baf3ee4ae5c59ce6cf2894c8070b2311f67898bf9b",
       "bytes": 2028
@@ -1669,8 +1674,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/world/WorldBar.vue",
-      "sha256": "b047e2a565bda2e5d8b9d3340184ba880464b2a07afec2316c68985dfebc4b89",
-      "bytes": 8350
+      "sha256": "2adce9d59e57874d4c4fdc90bbe019d892e978c199582eb5eb71c17809108dea",
+      "bytes": 8660
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/world/WorldDetailModal.vue",
@@ -1738,9 +1743,14 @@
       "bytes": 1097
     },
     {
+      "path": "src/瓦罗兰/界面/桌面端/utils/desktop-fullscreen.ts",
+      "sha256": "68b51b03d30ab54ee12ad5c56e757ceb947d008af5635bc3ea62e504e6166d57",
+      "bytes": 3590
+    },
+    {
       "path": "src/瓦罗兰/界面/桌面端/utils/desktop-sizing.ts",
-      "sha256": "183bf348669965b504d1aede4c5f21a623db2a867e87d43e6c3176f9785544df",
-      "bytes": 3470
+      "sha256": "ea5d52f9500bd91c037801cc50739d0fc73b0f539ea28aa5ea29389dc27784a9",
+      "bytes": 3996
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/entity.ts",

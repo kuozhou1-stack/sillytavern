@@ -4,10 +4,10 @@
 
 ## 构建
 
-使用已验证的 pnpm 11.6.0，解压后在根目录执行 pnpm install --frozen-lockfile，然后执行以下命令。Node.js 应支持 TypeScript 类型擦除及 fs.globSync，与当前构建环境相同的版本为 v24.16.0。构建前按 source-manifest.json 的 externalAssets，从各条目的 url 下载独立地图，放到 path 指定的相对路径，并核对 SHA-256。
+使用已验证的 pnpm 11.6.0，解压后在根目录执行 pnpm install --frozen-lockfile，然后执行以下命令。Node.js 应支持 TypeScript 类型擦除及 fs.globSync，与当前构建环境相同的版本为 v24.16.0。构建前按 source-manifest.json 的 externalAssets，从各条目的 url 下载独立地图与角色头像，放到 path 指定的相对路径，并核对 SHA-256。
 
 ```powershell
-node src/瓦罗兰/工具/构建.mjs --release --output=src/瓦罗兰/发布/重建/dist/瓦罗兰 --catalog-url=https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%A7%92%E8%89%B2%E8%B5%84%E6%BA%90/index.json
+node src/瓦罗兰/工具/构建.mjs --release --output=src/瓦罗兰/发布/重建/dist/瓦罗兰 --catalog-url=https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%A7%92%E8%89%B2%E8%B5%84%E6%BA%90/index.json
 ```
 
 ## 来源与许可
@@ -15,7 +15,7 @@ node src/瓦罗兰/工具/构建.mjs --release --output=src/瓦罗兰/发布/重
 - 原项目许可证保留在根目录 LICENSE。
 - 卡内世界书扫描和预设组装移植自 SillyTavern 1.18.0，固定提交 51ad27fb86d39a3daca3adaa970375c9670c12df。来源地址 https://github.com/SillyTavern/SillyTavern/tree/51ad27fb86d39a3daca3adaa970375c9670c12df 。上游 AGPL 许可证保留在 src/瓦罗兰/运行/generation/SILLYTAVERN-LICENSE.txt，修改范围见对应源文件头。
 - 发送适配参考 Tavern Helper 固定提交 b1566767a111348aaa007e0044e786835330f884。来源地址 https://github.com/N0VI028/JS-Slash-Runner/tree/b1566767a111348aaa007e0044e786835330f884 。PolyForm Noncommercial 1.0.0 文本保留在 src/瓦罗兰/运行/generation/TAVERN-HELPER-LICENSE.txt。
-- 其余复用声明、版权注释和依赖版本随对应源文件及 pnpm-lock.yaml 保留。运行/地图资源.json 列出世界总图及各地区图幅。源码包和独立地图文件沿用相同的相对路径。
+- 其余复用声明、版权注释和依赖版本随对应源文件及 pnpm-lock.yaml 保留。运行/地图资源.json 列出世界总图及各地区图幅。源码包、独立地图和角色头像文件沿用相同的相对路径。
 
 ## 请求事件合同
 

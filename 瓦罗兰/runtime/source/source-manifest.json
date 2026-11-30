@@ -1,6 +1,6 @@
 {
   "node": "v24.16.0",
-  "catalogUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%A7%92%E8%89%B2%E8%B5%84%E6%BA%90/index.json",
+  "catalogUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%A7%92%E8%89%B2%E8%B5%84%E6%BA%90/index.json",
   "files": [
     {
       "path": "@types/function/audio.d.ts",
@@ -339,8 +339,8 @@
     },
     {
       "path": "src/瓦罗兰/外置设定/manifest.json",
-      "sha256": "8155c42988d3e9b1f540e05464bd6fcb2cf3fee7a36753aaf1ab8b81e99bf478",
-      "bytes": 806
+      "bytes": 981,
+      "sha256": "a09f0a07bb27cd75f410dc7cab05602e2f8e65f5dd6a44be6a30f1e98bfae7a3"
     },
     {
       "path": "src/瓦罗兰/外置设定/地点/区域与地图.json",
@@ -353,19 +353,29 @@
       "bytes": 484941
     },
     {
+      "path": "src/瓦罗兰/外置设定/头像/头像清单.json",
+      "bytes": 30880,
+      "sha256": "9396533e6187cee3853e35a2ccb0f68739ac5a66745c3065809218183d54f789"
+    },
+    {
       "path": "src/瓦罗兰/外置设定/组织/四象限组织.json",
       "sha256": "b4caa4386c0b1f8fc56649fc76ff404bcce95600247bd97fe13aa6e721c61f67",
       "bytes": 79267
     },
     {
+      "path": "src/瓦罗兰/工具/同步外置设定.mjs",
+      "bytes": 27063,
+      "sha256": "e757ff84c8e989b525926bd34cf3416ecde274c37d0e866f3b512d0595dc0df0"
+    },
+    {
       "path": "src/瓦罗兰/工具/打包运行源码.mjs",
-      "sha256": "22544c7f304ee1986f7ad5c53e94e68c2d6b038bdb570b0d1cd2130eaf06fd87",
-      "bytes": 6607
+      "bytes": 6820,
+      "sha256": "a50ec27dd94fb111d1e48c71903e0a149eb4b269f1f761657a78fd6d8a068758"
     },
     {
       "path": "src/瓦罗兰/工具/构建.mjs",
-      "sha256": "2e7aa21710e25322fb2c36114192db991902a6d00d97f71189fe3158341a3e0c",
-      "bytes": 9478
+      "bytes": 10326,
+      "sha256": "5e384c1dbef10d1032b8d8a9d529a363ec75b636587908a3eed16eef80035276"
     },
     {
       "path": "src/瓦罗兰/工具/构建角色资源.cjs",
@@ -1629,8 +1639,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/shared/CharacterAvatar.vue",
-      "sha256": "4b904863c96825941007d23ae8e434d5d52fe76b37e4e6485a9083d914d1fb81",
-      "bytes": 9582
+      "bytes": 9626,
+      "sha256": "0c04f683679c5a224bb0a45de0d5e838aac41dc3ec1a33ba0b22eec85b5219ea"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/shared/CharacterBatchImport.vue",
@@ -2284,8 +2294,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/设定路径.json",
-      "sha256": "1aaa153903b9ef122bb5f0439f0d1eb1143661ba274d5987636a8e41b97e2cf8",
-      "bytes": 231
+      "bytes": 248,
+      "sha256": "1c3bd4fad14ad7ec236e36583d6d9060a88c3a40e798c7f1adde38cd7dbc8255"
     },
     {
       "path": "tsconfig.json",
@@ -2327,102 +2337,1362 @@
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/10-恕瑞玛.webp",
       "sha256": "c93e2316009b731fdd3b8d1e5d4b653b7e6b6b0fbf4088a76db0a87bb6e607d4",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/10-%E6%81%95%E7%91%9E%E7%8E%9B.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/10-%E6%81%95%E7%91%9E%E7%8E%9B.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/11-以绪塔尔.webp",
       "sha256": "dd0e9a20797d01ec46d10afc96b4e9c63f3f600b763f5e4fc932e2f9c89f8bf5",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/11-%E4%BB%A5%E7%BB%AA%E5%A1%94%E5%B0%94.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/11-%E4%BB%A5%E7%BB%AA%E5%A1%94%E5%B0%94.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/12-巨神峰.webp",
       "sha256": "f95a4991c88387b9d72586cb70ded7c0c6a6507465c23db1e8509582d816c8e2",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/12-%E5%B7%A8%E7%A5%9E%E5%B3%B0.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/12-%E5%B7%A8%E7%A5%9E%E5%B3%B0.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/13-暗影岛.webp",
       "sha256": "30246ae95d8851cf22c88cad9a3ccae5e8a5f656f4fb4e5e7de193e4deccb866",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/13-%E6%9A%97%E5%BD%B1%E5%B2%9B.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/13-%E6%9A%97%E5%BD%B1%E5%B2%9B.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/00-世界总图.webp",
       "sha256": "00ad610ce46c9f5a549e602e21c1875a2ffa7f23922d24a8000aaa08e9ed4d27",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/00-%E4%B8%96%E7%95%8C%E6%80%BB%E5%9B%BE.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/00-%E4%B8%96%E7%95%8C%E6%80%BB%E5%9B%BE.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/01-瓦罗兰市.webp",
       "sha256": "bb3fc25d7570c2c692cf918793dc803942841c978acd3187ce349c39e12f7072",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/01-%E7%93%A6%E7%BD%97%E5%85%B0%E5%B8%82.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/01-%E7%93%A6%E7%BD%97%E5%85%B0%E5%B8%82.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/02-诺克斯维加斯.webp",
       "sha256": "ddba0196916c4dbfed90d15d38d769739065d8e7ce7a9d1266d38857a80421ad",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/02-%E8%AF%BA%E5%85%8B%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/02-%E8%AF%BA%E5%85%8B%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/03-远古召唤师峡谷.webp",
       "sha256": "a6c1e64ad55ed85211ebefb200a029c2a8c0ecb87ef2af09578a454b53406abe",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/03-%E8%BF%9C%E5%8F%A4%E5%8F%AC%E5%94%A4%E5%B8%88%E5%B3%A1%E8%B0%B7.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/03-%E8%BF%9C%E5%8F%A4%E5%8F%AC%E5%94%A4%E5%B8%88%E5%B3%A1%E8%B0%B7.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/04-德玛西亚.webp",
       "sha256": "b2ea6671d97b545385634dbe86af6a3be12efda6ef436042cc0cf9895f5aa6f2",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/04-%E5%BE%B7%E7%8E%9B%E8%A5%BF%E4%BA%9A.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/04-%E5%BE%B7%E7%8E%9B%E8%A5%BF%E4%BA%9A.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/05-诺克萨斯.webp",
       "sha256": "06c11c5e5a693cc284e4281696ad572ca4b1be3ad3651bf9c63f44c371b16968",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/05-%E8%AF%BA%E5%85%8B%E8%90%A8%E6%96%AF.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/05-%E8%AF%BA%E5%85%8B%E8%90%A8%E6%96%AF.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/06-弗雷尔卓德.webp",
       "sha256": "413167dbf5f148a75caac945ed8cac70f0346cdbe954dcd1faa5cf531852c831",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/06-%E5%BC%97%E9%9B%B7%E5%B0%94%E5%8D%93%E5%BE%B7.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/06-%E5%BC%97%E9%9B%B7%E5%B0%94%E5%8D%93%E5%BE%B7.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/07-皮尔特沃夫与祖安.webp",
       "sha256": "d9d64c372a939c46bc351f6815b12e33a5a684831dc9427ef05d16902a354c9e",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/07-%E7%9A%AE%E5%B0%94%E7%89%B9%E6%B2%83%E5%A4%AB%E4%B8%8E%E7%A5%96%E5%AE%89.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/07-%E7%9A%AE%E5%B0%94%E7%89%B9%E6%B2%83%E5%A4%AB%E4%B8%8E%E7%A5%96%E5%AE%89.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/08-艾欧尼亚.webp",
       "sha256": "2d25ec5aeaabc43465a3f3052b1416ee60c755eb6d09a4b5cf2bca4ef9512fb7",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/08-%E8%89%BE%E6%AC%A7%E5%B0%BC%E4%BA%9A.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/08-%E8%89%BE%E6%AC%A7%E5%B0%BC%E4%BA%9A.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/09-比尔吉沃特.webp",
       "sha256": "c754b9c9565b388d57bc204a9749fd9ae42b86342febb076cd041a818bd4ba03",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/09-%E6%AF%94%E5%B0%94%E5%90%89%E6%B2%83%E7%89%B9.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/09-%E6%AF%94%E5%B0%94%E5%90%89%E6%B2%83%E7%89%B9.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/14-1-班德尔城奇境.webp",
       "sha256": "f7bf611bfe06cd75fc927448a09b0900a8226cf277e836d41296ebc774a64626",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/14-1-%E7%8F%AD%E5%BE%B7%E5%B0%94%E5%9F%8E%E5%A5%87%E5%A2%83.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/14-1-%E7%8F%AD%E5%BE%B7%E5%B0%94%E5%9F%8E%E5%A5%87%E5%A2%83.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/14-2-远洋东大陆航线节点.webp",
       "sha256": "655c879f85891a3330e5f6409b6091bed6949279fac065c04bc6a5132fafc362",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/14-2-%E8%BF%9C%E6%B4%8B%E4%B8%9C%E5%A4%A7%E9%99%86%E8%88%AA%E7%BA%BF%E8%8A%82%E7%82%B9.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/14-2-%E8%BF%9C%E6%B4%8B%E4%B8%9C%E5%A4%A7%E9%99%86%E8%88%AA%E7%BA%BF%E8%8A%82%E7%82%B9.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-1-星陨梦境域.webp",
       "sha256": "f3465b49d5f229c8e351db0681fe5fea159995f85d9fbb8dae3eaff7768af558",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-1-%E6%98%9F%E9%99%A8%E6%A2%A6%E5%A2%83%E5%9F%9F.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-1-%E6%98%9F%E9%99%A8%E6%A2%A6%E5%A2%83%E5%9F%9F.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-2-精神界梦魇与绽灵神域.webp",
       "sha256": "bef1491c4d6d691c9fa9d8db6d75c108555723026c7c83fe29ce4a6bb87cbc6f",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-2-%E7%B2%BE%E7%A5%9E%E7%95%8C%E6%A2%A6%E9%AD%87%E4%B8%8E%E7%BB%BD%E7%81%B5%E7%A5%9E%E5%9F%9F.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-2-%E7%B2%BE%E7%A5%9E%E7%95%8C%E6%A2%A6%E9%AD%87%E4%B8%8E%E7%BB%BD%E7%81%B5%E7%A5%9E%E5%9F%9F.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-3-暗星奇点裂隙域.webp",
       "sha256": "e288cfa56928f168ced247afb8beeb151248bea15c328ea6a4383f22d4872898",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-3-%E6%9A%97%E6%98%9F%E5%A5%87%E7%82%B9%E8%A3%82%E9%9A%99%E5%9F%9F.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-3-%E6%9A%97%E6%98%9F%E5%A5%87%E7%82%B9%E8%A3%82%E9%9A%99%E5%9F%9F.webp"
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-4-虚空深渊蚀界带.webp",
       "sha256": "798fb9b96a51e30a13f62783cc76395b12f783aef71d07b12a2cacf5f3af1869",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/aa900a46ccef2f4ecdc9ad2efb353114ea93ffc2/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-4-%E8%99%9A%E7%A9%BA%E6%B7%B1%E6%B8%8A%E8%9A%80%E7%95%8C%E5%B8%A6.webp"
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-4-%E8%99%9A%E7%A9%BA%E6%B7%B1%E6%B8%8A%E8%9A%80%E7%95%8C%E5%B8%A6.webp"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/阿克尚/原皮.png",
+      "sha256": "f6565cd55bc41ca59cc4e02ced8bccab56a7b6d4cc3ee49261b724a5797358e6",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E5%85%8B%E5%B0%9A/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/阿克尚/战斗学院.png",
+      "sha256": "f7c13271be335ff426481eb53d5bc3b6bbe5fa203d195901036bb1f92a99ce60",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E5%85%8B%E5%B0%9A/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/阿利斯塔/原皮.png",
+      "sha256": "0156728060b2bd7baae21c935b7aca052574565a9422b2f4a9694c34f9d8ae63",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E5%88%A9%E6%96%AF%E5%A1%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/阿木木/原皮.png",
+      "sha256": "f2902916191aa03d7cbd4ebd9bbe5b23abfd4c89e1126ed658644774dd4be189",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E6%9C%A8%E6%9C%A8/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/阿兹尔/原皮.png",
+      "sha256": "f489d44ffa76dae71cda071ef003b0a5c432b4656ae45b81594474da4d639e6f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E5%85%B9%E5%B0%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/艾克/星之守护者.png",
+      "sha256": "6e92409920f17c6bf19575f99444c448e66d8ee1cd3b9a743e35a2f6bf911445",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E5%85%8B/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/艾克/真实伤害.png",
+      "sha256": "52c52d34f58faa91c5089fafb7ff8a10eb04fab61ad759d3289269e3dab355b3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E5%85%8B/%E7%9C%9F%E5%AE%9E%E4%BC%A4%E5%AE%B3.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/艾翁/灵魂莲华.png",
+      "sha256": "db5e64e0060afc4c847f2013242789fad80c39c46cd7ffa2d7ab4a2c1f7415b4",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E7%BF%81/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/艾翁/原皮.png",
+      "sha256": "a3bd99eb3e3e7534f27a2a4175c3e1475f7cd592cb004b766c0396a0ec1f88e5",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E7%BF%81/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/奥恩/原皮.png",
+      "sha256": "72ca9d3e419d3f665c59af6f235be2264dfa5813cde6e70591f57abf5a2caaf9",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%A5%E6%81%A9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/奥拉夫/光明哨兵.png",
+      "sha256": "cab01a19ff576802a0a03ef3733f402bf6503d73da325030c095c8474de86c66",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%A5%E6%8B%89%E5%A4%AB/%E5%85%89%E6%98%8E%E5%93%A8%E5%85%B5.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/奥瑞利安·索尔/原皮.png",
+      "sha256": "aa9f0188cb801d2b24a84dbeeea289e56fa3488e4771e65e1ca8666da7dc3494",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%A5%E7%91%9E%E5%88%A9%E5%AE%89%C2%B7%E7%B4%A2%E5%B0%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/巴德/咖啡甜心.png",
+      "sha256": "145a75209c5d680561eeab9a0c4c6a80d47cd24071c6733ed4e9dba35d337549",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B7%B4%E5%BE%B7/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/布兰德/原皮.png",
+      "sha256": "4238dbbbc2527a8ddfaf1b1f6d77fd736391d520a148d13b0182afb89a82facc",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B8%83%E5%85%B0%E5%BE%B7/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/布里茨/原皮.png",
+      "sha256": "bbbeec8e018f90ae9d899d50a8f1ef18c12b0ab401c8c879fbb3ce59fc349644",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B8%83%E9%87%8C%E8%8C%A8/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/布隆/烤肉大师.png",
+      "sha256": "d84d0c57b2d4157c7799075b537fb794f64a731a4b2a75846a8f6d5ebbcda0e0",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B8%83%E9%9A%86/%E7%83%A4%E8%82%89%E5%A4%A7%E5%B8%88.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/布隆/泳池派对.png",
+      "sha256": "4370d469c6398ba0111db2b47e82d214fae20d5446ae491aaf986f457e437dab",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B8%83%E9%9A%86/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/锤石/暗星.png",
+      "sha256": "572bb4535b4dce66ea8eda152d0875437bedd947bc2c9baa6f8c47111bffa3c5",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%94%A4%E7%9F%B3/%E6%9A%97%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/崔斯特/地下都市梦魇.png",
+      "sha256": "3e9a7b0c8a41826bb41de2348317d32aaa9dd625b7d599500827e2c962e980af",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B4%94%E6%96%AF%E7%89%B9/%E5%9C%B0%E4%B8%8B%E9%83%BD%E5%B8%82%E6%A2%A6%E9%AD%87.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/崔斯特/原皮.png",
+      "sha256": "0dd2907753e8a37bb51e6ed972e5953aaf914324a3d18e322e88b8c2e5b9aaf2",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B4%94%E6%96%AF%E7%89%B9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/德莱厄斯/灌篮高手.png",
+      "sha256": "eeeb71d9a9ba7570e6a0133a0158788d467300eaca22b7cccbf3471008eefc8a",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BE%B7%E8%8E%B1%E5%8E%84%E6%96%AF/%E7%81%8C%E7%AF%AE%E9%AB%98%E6%89%8B.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/德莱厄斯/原皮.png",
+      "sha256": "4f2c12f201f6f01a6754d2f81b047212fcb4724307efe28f67645efaedb608f6",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BE%B7%E8%8E%B1%E5%8E%84%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/德莱文/金牌主播.png",
+      "sha256": "3f3b189f168d1f84e31a93442b95d0d97784f203d40226a8a77bba66e69f2785",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BE%B7%E8%8E%B1%E6%96%87/%E9%87%91%E7%89%8C%E4%B8%BB%E6%92%AD.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/德莱文/泳池派对.png",
+      "sha256": "4b134d0737c2219434dc08b34109e630577890d32517a354391657e520ec1686",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BE%B7%E8%8E%B1%E6%96%87/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/厄斐琉斯/莲华温泉.png",
+      "sha256": "aa650c3f0167c4114480cfc7202c77ca5011f24dace882b86e72dd5252f05c38",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8E%84%E6%96%90%E7%90%89%E6%96%AF/%E8%8E%B2%E5%8D%8E%E6%B8%A9%E6%B3%89.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/厄斐琉斯/心之钢.png",
+      "sha256": "8f870e1fec942491d7bfd5438b04031a29c87e69735447e916a8d1b9434503f5",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8E%84%E6%96%90%E7%90%89%E6%96%AF/%E5%BF%83%E4%B9%8B%E9%92%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/厄加特/星之守护者COS.png",
+      "sha256": "2bef5e44e64e3dcab102b931d44eda868748c9db2128d624e5f6818ad0cc9df4",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8E%84%E5%8A%A0%E7%89%B9/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85COS.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/厄加特/原皮.png",
+      "sha256": "d699ab6a0166ab8b11193525a5c3eb479d425f3c355abb1fac3b4e6d46ef589e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8E%84%E5%8A%A0%E7%89%B9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/菲兹/原皮.png",
+      "sha256": "8a2c07d6704d350a6e21778d7a85fe7c69e1d56aaea9cbcb1c904bf17c4cd658",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8F%B2%E5%85%B9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/费德提克/星之吞噬者.png",
+      "sha256": "ada7279cb73f8a68e1acf3c0fa5169ec3a25e990053a3ed7bc18f914d925ebe3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%B4%B9%E5%BE%B7%E6%8F%90%E5%85%8B/%E6%98%9F%E4%B9%8B%E5%90%9E%E5%99%AC%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/弗拉基米尔/黑色玫瑰假面舞会.png",
+      "sha256": "6af412fd360e557ff106cc94e8262b99ae3483962d353442a4fac8752db8dfbf",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94/%E9%BB%91%E8%89%B2%E7%8E%AB%E7%91%B0%E5%81%87%E9%9D%A2%E8%88%9E%E4%BC%9A.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/弗拉基米尔/咖啡甜心.png",
+      "sha256": "3d0873ec9dbb6abc45b59107242b5e656abb267de5e64b8797aea266493dc2df",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/佛耶戈/王.png",
+      "sha256": "7028d9483e7df5f09859bb899217ddc0251fdfffa112026641b33222f9125575",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BD%9B%E8%80%B6%E6%88%88/%E7%8E%8B.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/盖伦/原皮.png",
+      "sha256": "8a5294e9add4b7af7c20e8869c27d7124998232923f4d841981b2b11c16084a3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%9B%96%E4%BC%A6/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/盖伦/战斗学院.png",
+      "sha256": "91e70a43a2c6ad5c04603af4be891be327548d7259497cbabc0237de47ea8bc3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%9B%96%E4%BC%A6/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/格雷福斯/光明哨兵.png",
+      "sha256": "1e1a8f354fdcdc605287b5a96c89c79bfb27821ae4feee1a3dac3d0bb24e0ade",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%A0%BC%E9%9B%B7%E7%A6%8F%E6%96%AF/%E5%85%89%E6%98%8E%E5%93%A8%E5%85%B5.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/格雷福斯/泳池派对.png",
+      "sha256": "659a032dd58558691ee9cc0dcf53ac234c32b79cc1b6e36d7accb66597fcb32c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%A0%BC%E9%9B%B7%E7%A6%8F%E6%96%AF/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/格雷福斯/战斗学院.png",
+      "sha256": "1335e6096dd472bc20128ad733cdee9f99f33e0242c18befda45176903cb611d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%A0%BC%E9%9B%B7%E7%A6%8F%E6%96%AF/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/古拉加斯/超级音乐粉丝.png",
+      "sha256": "5be869cd46c6b7a3a899337806de4f05049f7611af4b7bcd5c194175f444052d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8F%A4%E6%8B%89%E5%8A%A0%E6%96%AF/%E8%B6%85%E7%BA%A7%E9%9F%B3%E4%B9%90%E7%B2%89%E4%B8%9D.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/古拉加斯/原皮.png",
+      "sha256": "707fd8047f104330dc26ad3d0febe8fc614910d81d89de95d56276662c5cc668",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8F%A4%E6%8B%89%E5%8A%A0%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/赫卡里姆/原皮.png",
+      "sha256": "9bc7c153c58880c358c5c049346814252f5cfcabbbce61085ecd3776d5383f16",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%B5%AB%E5%8D%A1%E9%87%8C%E5%A7%86/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/黑默丁格/教授.png",
+      "sha256": "0b63741caed468f173bf0eaa5c2e90768ed87efb7f3e689f7c70165e56834a1a",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%BB%91%E9%BB%98%E4%B8%81%E6%A0%BC/%E6%95%99%E6%8E%88.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/黑默丁格/泳池派对.png",
+      "sha256": "e67b1e9698009230e6a7f75f9a9e17ac8c0986a5e373eeedd25d1715197b4e7e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%BB%91%E9%BB%98%E4%B8%81%E6%A0%BC/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/彗/灵魂莲华.png",
+      "sha256": "7ccd5c88bdeded88aaa36751b6c23a3cc21b6be7edb2cc232566c8689446f736",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BD%97/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/彗/原皮.png",
+      "sha256": "ca7f05280944a08976cb93b5c19c5b93b4138debce23fed8d1eb58d385b3319c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BD%97/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/基兰/原皮.png",
+      "sha256": "18cec08ae156ada16c91443818dc8e18486899efa0e311ae8c29fd8ab6199272",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%9F%BA%E5%85%B0/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/吉格斯/泳池派对.png",
+      "sha256": "415ae71cedb913c8775187058d47e022422006e2bd411c9a3fed67264b93827a",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%90%89%E6%A0%BC%E6%96%AF/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/加里奥/原皮.png",
+      "sha256": "b2fe6b6aa13aa70c3bc59bef4bf1aef7976cc461505f1d156971c950fa59c70e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8A%A0%E9%87%8C%E5%A5%A5/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/嘉文四世/原皮.png",
+      "sha256": "8a0b550b9db0afd5a70f3779dfc816a16a77b49410305a94427dd8fa53d95518",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%98%89%E6%96%87%E5%9B%9B%E4%B8%96/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/贾克斯/武神.png",
+      "sha256": "800fb667cb66c1b4d524e5ab90d71d5cf71f1477d68e88d7d89c9eab5df9440c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%B4%BE%E5%85%8B%E6%96%AF/%E6%AD%A6%E7%A5%9E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/劫/天煞.png",
+      "sha256": "035e2122ce1175fa4fd458dd9d4a9375f19f4ce7d734cbb47942cb39dec3b422",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8A%AB/%E5%A4%A9%E7%85%9E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/杰斯/双城之战.png",
+      "sha256": "0626f6bbd24bbd96e1a2d51a39ecc86e0a60726eaa8ddbd03a5c285ac9420b0d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%9D%B0%E6%96%AF/%E5%8F%8C%E5%9F%8E%E4%B9%8B%E6%88%98.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/杰斯/战斗学院.png",
+      "sha256": "4846fdc02675bb28058628914d35d2eb872dc0b300eab294a2e9970f615773bd",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%9D%B0%E6%96%AF/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/烬/暗星.png",
+      "sha256": "f2ac234d523c24bbf208e29fa1224c0b68516e66c270b0a19144138e456065a3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%83%AC/%E6%9A%97%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/烬/原皮.png",
+      "sha256": "8390994435e2ef9bba5cbe399de7e7b27ad2f3dede5d2be1d102703bce97d009",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%83%AC/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/卡尔萨斯/原皮.png",
+      "sha256": "5a3cd0cfc825ebeac9be8656f5de5f706760ed55c8252334cd559ebb0daf71f3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E5%B0%94%E8%90%A8%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/卡萨丁/原皮.png",
+      "sha256": "51ad631b6bc0bd4541695aaff30bd106ceba6b92ab46f3f78805e5c67e6ccbc4",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E8%90%A8%E4%B8%81/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/卡兹克/暗星.png",
+      "sha256": "34e7651210bff0d8f742d76eb6bd12e1d8d0e187a87c1d1f870ffc751f8d1ac0",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E5%85%B9%E5%85%8B/%E6%9A%97%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/凯南/原皮.png",
+      "sha256": "61fa9c594d1103f1e0f35049431fc7fd1de6f550dd81fb992bce200cf2adff32",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%87%AF%E5%8D%97/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/凯隐/心之钢.png",
+      "sha256": "71b7e3fe00247cf466966614f5457b3386d7cdd2b72fe3134f0963feed16d054",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%87%AF%E9%9A%90/%E5%BF%83%E4%B9%8B%E9%92%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/凯隐/战斗学院.png",
+      "sha256": "ddf25c65f88222626230643c3d2cbd03d873166e7d66d72bc828907a4fe88b49",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%87%AF%E9%9A%90/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/科加斯/暗星.png",
+      "sha256": "4b16dd7bcfab48d476575d954c03ca2806b84106e1d9a08e2a990b42029c8f01",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%A7%91%E5%8A%A0%E6%96%AF/%E6%9A%97%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/克格莫/原皮.png",
+      "sha256": "f248911acbaf366f843ecca23da6ba990c74b18c346bc53602276c1486471c8a",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%85%8B%E6%A0%BC%E8%8E%AB/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/克烈/原皮.png",
+      "sha256": "718527266f24f437baeba47e00b869a6bf0720424220af2fa0fe9e55e394c1d0",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%85%8B%E7%83%88/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/库奇/柯基.png",
+      "sha256": "c860f1cabf397d1bb72ce8b9b512bfddf4a13bf992df5e44d6555a20580d7519",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%BA%93%E5%A5%87/%E6%9F%AF%E5%9F%BA.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/奎桑提/心之钢.png",
+      "sha256": "7f7cc0d6976f85c9b2009434f68a76f2c0ad546a722bcf1cb72eddc277fe8f08",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%8E%E6%A1%91%E6%8F%90/%E5%BF%83%E4%B9%8B%E9%92%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/拉莫斯/原皮.png",
+      "sha256": "0a59e8b6bd2c89a0554c994e280f7ff5440f727bb0c9fb54af9cb850c94bac54",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%8B%89%E8%8E%AB%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/兰博/咖啡甜心.png",
+      "sha256": "9c01f91e1c1fa17648db0dc5a5b957ab1b1e7a8350a3c815f209c359dd220578",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%85%B0%E5%8D%9A/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/雷恩加尔/光明哨兵.png",
+      "sha256": "b4cd92344011eb08267d2ad143e98deaa2c006c107bccf8b13fc72adb5281585",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%9B%B7%E6%81%A9%E5%8A%A0%E5%B0%94/%E5%85%89%E6%98%8E%E5%93%A8%E5%85%B5.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/雷克顿/原皮.png",
+      "sha256": "a85850258445e93ab5e228f01ab03fa31dd0994ee3675d94b0860408840ef083",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%9B%B7%E5%85%8B%E9%A1%BF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/李青/泳池派对.png",
+      "sha256": "36011a6d2e465c021c53f09c3ee246c72d448f332588b6ae420392d314e7bc3c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%9D%8E%E9%9D%92/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/李青/原皮.png",
+      "sha256": "526482eb453efb16253ce37b325b9d20d3da5907cd95948d3f67416e265cb6e4",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%9D%8E%E9%9D%92/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/卢锡安/原皮.png",
+      "sha256": "b18850d3519eb0bb3a3510912cb08d09f972b3ec92eb953ae6af4c4024a8ebd2",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A2%E9%94%A1%E5%AE%89/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/洛/熠_星之守护者.png",
+      "sha256": "7d95c9f8f6559214dcd974545158f7f0824a87a13133b13b4f5d98a2e8d529bc",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B4%9B/%E7%86%A0_%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/洛/战斗学院.png",
+      "sha256": "877ae6ccb64730be5ed1bf911b98f3a68c815892f977b29450b64046c78038b3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B4%9B/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/洛克/原皮.png",
+      "sha256": "89375b130a694c85fbebe26b97fc05637e904070e1a5faf413cce33a864a6b51",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B4%9B%E5%85%8B/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/玛尔扎哈/原皮.png",
+      "sha256": "92e0799caccdac11e75367016a5f587f3710204a27efaa1f8fe58d75b69b131c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%8E%9B%E5%B0%94%E6%89%8E%E5%93%88/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/茂凯/原皮.png",
+      "sha256": "0290cbcf16de30a24da5442a0e9f9910e7f8d13beb10de40875fe0b49888113c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8C%82%E5%87%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/蒙多医生/妖怪艺术家.png",
+      "sha256": "12ee9c8479385e581679df05c9a90f0a21fbb696220c9728aba316ebb959a8da",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%92%99%E5%A4%9A%E5%8C%BB%E7%94%9F/%E5%A6%96%E6%80%AA%E8%89%BA%E6%9C%AF%E5%AE%B6.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/蒙多医生/泳池派对.png",
+      "sha256": "eaa26473b2494d2d618afcef51759ebec7bce763145a341db688bcd12fb582e3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%92%99%E5%A4%9A%E5%8C%BB%E7%94%9F/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/米利欧/原皮.png",
+      "sha256": "df9ddfd88b0e0cc30fd60b7a295eb942870e78b48ee515dc393225c3d6bf0f45",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%B1%B3%E5%88%A9%E6%AC%A7/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/魔腾/原皮.png",
+      "sha256": "b457ef8b44f5635c4889507a273130ee3089b7976f4a1e9b4947f6a6aca6a407",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%AD%94%E8%85%BE/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/莫德凯撒/暗星.png",
+      "sha256": "f80b86e801b7d1c528eb2a7acc98603b7ce7cb5840dd9a028aa86f1119e7eb3e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8E%AB%E5%BE%B7%E5%87%AF%E6%92%92/%E6%9A%97%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/墨菲特/泳池派对.png",
+      "sha256": "4f57cb208cc11800d72f56901e39bb3a52614580b5b31806d6579429c8e07ec9",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A2%A8%E8%8F%B2%E7%89%B9/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/纳尔/原皮.png",
+      "sha256": "79a46540ac02a0688c939f8470affc4a44c353b2154616122b2cba942e966de8",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%BA%B3%E5%B0%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/内瑟斯/原皮.png",
+      "sha256": "d6022753423669d9bb1725b62d5df1ae5b8a9d8f79ab10d31fa789e5ab64199c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%86%85%E7%91%9F%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/努努和威朗普/原皮.png",
+      "sha256": "002be749d280f0acc613832ab3657e29ad3ed92ac13c3eea3b905ebefb4e0e6e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8A%AA%E5%8A%AA%E5%92%8C%E5%A8%81%E6%9C%97%E6%99%AE/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/诺提勒斯/原皮.png",
+      "sha256": "ec9dd2d59a6a40337aa9a607858b714fc5f57b034a5d8ae4427f09dd0c8c37a7",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%AF%BA%E6%8F%90%E5%8B%92%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/派克/灰烬骑士.png",
+      "sha256": "13229d311842d303523a4d73bcf96cc5718dbd37cefacafff202f8effbf63354",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B4%BE%E5%85%8B/%E7%81%B0%E7%83%AC%E9%AA%91%E5%A3%AB.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/潘森/原皮.png",
+      "sha256": "25c9d5f3a89493b7ca7097b9815856e6dbd42696b26b2f2a493e09d821195cdf",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%BD%98%E6%A3%AE/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/普朗克/原皮.png",
+      "sha256": "507b56dbde65ac1c8ec590421847be723835c2121b6bf1f0c4802b6e651f55c6",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%99%AE%E6%9C%97%E5%85%8B/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/瑞兹/原皮.png",
+      "sha256": "a338daf258a09d2e4cb270e612cbf83c2b3364d32085f066c39715ca0c45b5b0",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%91%9E%E5%85%B9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/萨科/暗星.png",
+      "sha256": "22ab5608fdde43d6860ef576ca98d5d9bcf92f3e14f0b581941b959b6fbafaff",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%90%A8%E7%A7%91/%E6%9A%97%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/塞拉斯/暗星.png",
+      "sha256": "7186adda4dd15729c844994c8b689c7c6fe23bcbcc9490bda482d08ccd2a9a03",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A1%9E%E6%8B%89%E6%96%AF/%E6%9A%97%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/赛恩/原皮.png",
+      "sha256": "c843fdf063cb1f06529ebf7f9e6fa5ee749e2bfda14edf33c66a13ca89a159a8",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%B5%9B%E6%81%A9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/瑟提/莲华温泉.png",
+      "sha256": "6995328869f7f15020716833285371955c42d5b2bfdb7f13585ec89ea89f2b4f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%91%9F%E6%8F%90/%E8%8E%B2%E5%8D%8E%E6%B8%A9%E6%B3%89.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/瑟提/心之钢.png",
+      "sha256": "1db01859c11c23bb89c920d302953ed976533f82925257042dec224f05fe6655",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%91%9F%E6%8F%90/%E5%BF%83%E4%B9%8B%E9%92%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/瑟提/泳池派对.png",
+      "sha256": "8da58f1c17123ed76b6fe7b3a44d813402eaf6acd9ce7739a77a1c58d8368d34",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%91%9F%E6%8F%90/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/慎/原皮.png",
+      "sha256": "5507373230b5c41648e65866946032dd3a86843cd30948bc3c936b8632a3a1be",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%85%8E/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/斯卡纳/原皮.png",
+      "sha256": "b4cd82c1de547202eee10103465e62598186a206ba2adce5c2e7cf4b65c1ab15",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%96%AF%E5%8D%A1%E7%BA%B3/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/斯莫德/原皮.png",
+      "sha256": "7b2e732bafd25a079ccb58ae1c1d33dbeac0c46fd9fb6218c69eea087b75be2d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%96%AF%E8%8E%AB%E5%BE%B7/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/斯维因/原皮.png",
+      "sha256": "d32a552ae2ffe6b2053bb4b601c006c5e92e0510ae4cad8d6d740464ef0a6f91",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%96%AF%E7%BB%B4%E5%9B%A0/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/孙悟空/战斗学院.png",
+      "sha256": "399c22aa4e1d81219ef8c03ccf527b17ea98f71f81f91ee522b15efccab89ab0",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%AD%99%E6%82%9F%E7%A9%BA/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/塔里克/泳池派对.png",
+      "sha256": "ff4a28aa30206d6529ef24e415a82924428d9a9fbe481f1d22d8a55e48e48e11",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A1%94%E9%87%8C%E5%85%8B/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/塔姆/原皮.png",
+      "sha256": "ae85ca93cbba65c87f818052be581bc8e34a797a7dae5ed4c2184a9a3ff77675",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A1%94%E5%A7%86/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/泰达米尔/原皮.png",
+      "sha256": "bbdf192d2d82fe78751cffdd3e05d9271eef03bc6291c041e82e7405278385ff",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B3%B0%E8%BE%BE%E7%B1%B3%E5%B0%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/泰隆/原皮.png",
+      "sha256": "610bfaa266fd51fd11ec61c171e7cc8df59d9d2ab4716777e182398cd453c66d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B3%B0%E9%9A%86/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/特朗德尔/原皮.png",
+      "sha256": "934f70fb5d76f8054182183964a25b841b1f8e2d91782099a38ab434f9fba8ad",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%89%B9%E6%9C%97%E5%BE%B7%E5%B0%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/提莫/莲华温泉.png",
+      "sha256": "3e37da92fb8f947a885672c5bbb16b6a8737bae7d930a731917589dd84276c2e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%8F%90%E8%8E%AB/%E8%8E%B2%E5%8D%8E%E6%B8%A9%E6%B3%89.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/图奇/泳池派对.png",
+      "sha256": "8ff5f016c1f7574837c1fdc8309b46573e12de0d22a2a4197d1d9ed566ea1f32",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E5%9B%BE%E5%A5%87/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/韦鲁斯/原皮.png",
+      "sha256": "012ca3ae4562441e5f4685fa6cbdec857ee889f34fdfdb1259a315cc4be3cdd7",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E9%9F%A6%E9%B2%81%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/维迦/原皮.png",
+      "sha256": "f89e1ea2efebc244208e1c77acd4291bfb6bde7f387e195a7e731337a371fbf0",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%BB%B4%E8%BF%A6/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/维克托/救世主.png",
+      "sha256": "580905b8def7e1256766bdf1fb6e23f896b3149e9fba49a180e2d985c90ddb52",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%BB%B4%E5%85%8B%E6%89%98/%E6%95%91%E4%B8%96%E4%B8%BB.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/维克兹/原皮.png",
+      "sha256": "0203f9a78ea6cbfdca3c333b60067ddfba878013dea252f1b1ba22b5b91eda3b",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%BB%B4%E5%85%8B%E5%85%B9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/沃里克/原皮.png",
+      "sha256": "b29294ad0cdae616e0387a59f56dcf671377bebedf44a9ffd60479681dfa207e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B2%83%E9%87%8C%E5%85%8B/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/沃利贝尔/莲华温泉.png",
+      "sha256": "0b6abb360e32224b6d13a9f4ba930b5e6dd7e1db038ae8702bab71cba26976fa",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B2%83%E5%88%A9%E8%B4%9D%E5%B0%94/%E8%8E%B2%E5%8D%8E%E6%B8%A9%E6%B3%89.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/沃利贝尔/原皮.png",
+      "sha256": "09c11b1d763791d983fe699e845b1d3f1282a49f59c92a1c29b2f17329bfb5ef",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B2%83%E5%88%A9%E8%B4%9D%E5%B0%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/乌迪尔/原皮.png",
+      "sha256": "c01b210a0887adea45504129a3084631b2296714b16a0d9c91045bcfda18b13e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%B9%8C%E8%BF%AA%E5%B0%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/辛吉德/原皮.png",
+      "sha256": "61297a431c208ba83f8ad227a00fd8463af7494087cbbadcd17050a8b3539d81",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%BE%9B%E5%90%89%E5%BE%B7/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/亚恒/原皮.png",
+      "sha256": "3240fa14fb48c60d7b4b2dd9289bdd1e1e9ec41204bc50152c06cc8dd35a3e7a",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BA%9A%E6%81%92/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/亚索/灵魂莲华.png",
+      "sha256": "3891b30d65445eae976c4e05d93fad7c7dc5fb318508e539f976b2e8213efe1f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BA%9A%E7%B4%A2/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/亚索/真实伤害.png",
+      "sha256": "da1c898132f9476b7ef041c23ba2d575c72f20c807664f68a9a1e9c82abfd947",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BA%9A%E7%B4%A2/%E7%9C%9F%E5%AE%9E%E4%BC%A4%E5%AE%B3.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/亚托克斯/原皮.png",
+      "sha256": "cba63639bd4f6e138833c79dc6d966f7e0d5de3adde704ff32da811234b00910",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BA%9A%E6%89%98%E5%85%8B%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/伊泽瑞尔/心之钢.png",
+      "sha256": "cc810b83dbfc2d413c8a8b24af6c109b0393de0cfe2b61789c4fbbfeaa622b94",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BC%8A%E6%B3%BD%E7%91%9E%E5%B0%94/%E5%BF%83%E4%B9%8B%E9%92%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/伊泽瑞尔/星之守护者.png",
+      "sha256": "c73e99487d080b3c588d9046791d69738ab5911ec7c92499bbb8a9eb3b0f3b2c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BC%8A%E6%B3%BD%E7%91%9E%E5%B0%94/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/伊泽瑞尔/战斗学院.png",
+      "sha256": "bde1bfb09e5518b3dc6e3740c09ebab273c8e02a4dcf661e1af17b817675d807",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BC%8A%E6%B3%BD%E7%91%9E%E5%B0%94/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/易/灵魂莲华.png",
+      "sha256": "16aedec1a23f5513d7fca41b7d7b0c2bff394099451853700222ecf0a6b05dbf",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%98%93/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/易/原皮.png",
+      "sha256": "371e5e3a785b6f15dcf30f2aed2d46b1f4b6d77ca05da9e0d83ac7d6cb4f8abc",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%98%93/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/永恩/海之歌.png",
+      "sha256": "cdffd35b581b378b3455a8b486f952b2a841e288675d25d90127332fc891c144",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B0%B8%E6%81%A9/%E6%B5%B7%E4%B9%8B%E6%AD%8C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/永恩/心之钢.png",
+      "sha256": "e17c7daa17b914068bc154f512cacdac5631e88d9bb5eecc956ee83616d3dfe9",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B0%B8%E6%81%A9/%E5%BF%83%E4%B9%8B%E9%92%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/永恩/战斗学院.png",
+      "sha256": "7677027d3dca163737cbee18652d41b33c1eea971fe550297f3977bf8e6b03ce",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B0%B8%E6%81%A9/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/约里克/原皮.png",
+      "sha256": "2ea5b392c4032d992b4773a8664a2ca7b831ca214dd22164c0d0aae1d3f6ddc9",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E7%BA%A6%E9%87%8C%E5%85%8B/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/泽拉斯/暗星.png",
+      "sha256": "05f7d17e19adfc5702e65c5eb10442967a061b9008f602a15c1ccc6504044a08",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B3%BD%E6%8B%89%E6%96%AF/%E6%9A%97%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/扎克/泳池派对.png",
+      "sha256": "1548a52b43fab3ff6b06465543dcba8fa5f03f8246c20771c072c46163f18199",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E6%89%8E%E5%85%8B/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/次要角色/赵信/原皮.png",
+      "sha256": "d6b0a73c6f4caf4248fc9f0d3ff22094f5a79f3432dccd5c54e0574b7e2ea959",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E6%AC%A1%E8%A6%81%E8%A7%92%E8%89%B2/%E8%B5%B5%E4%BF%A1/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/阿卡丽/星之守护者.png",
+      "sha256": "b20b9252ca067cf80d0e8669d9c2ba98388c195a26ab865bf4295b0c64fc8001",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E5%8D%A1%E4%B8%BD/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/阿卡丽/真实伤害.png",
+      "sha256": "f3a796108e44df9aa78b3b03c471825a00bf9d6d98a19f31c5baf4605f2ace90",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E5%8D%A1%E4%B8%BD/%E7%9C%9F%E5%AE%9E%E4%BC%A4%E5%AE%B3.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/阿卡丽/KDA.png",
+      "sha256": "430bb31241a56cb612088511932096d208682880bffe41c7f3a9e46950a5d52e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E5%8D%A1%E4%B8%BD/KDA.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/阿狸/莲华温泉_2.png",
+      "sha256": "5860af16f415628f1d6e6c5db4b11aaee0ba66381d7af18d154a02a0009854bc",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E7%8B%B8/%E8%8E%B2%E5%8D%8E%E6%B8%A9%E6%B3%89_2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/阿狸/星之守护者.png",
+      "sha256": "049a4e1bc2166f1bb3d4a36f27f5d831daa5446672093f4d72e5d2761f54696a",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E7%8B%B8/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/阿狸/KDA.png",
+      "sha256": "644ea27c30558d2a58d4471c6163e569de0239740b80f68ac530646549032746",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E7%8B%B8/KDA.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/阿萝拉/原皮.png",
+      "sha256": "ba473afa7083474f71f93124c926dd8bbfa78bb86517519d1d540a6e97e28bc3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%98%BF%E8%90%9D%E6%8B%89/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/艾尼维亚/原皮.png",
+      "sha256": "cae08284cace86ccc9d4bebf63c62356f25a4d216790e1d7fb3e882e8a8de8aa",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E5%B0%BC%E7%BB%B4%E4%BA%9A/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/艾瑞莉娅/灵魂莲华.png",
+      "sha256": "8acdd5f96672981d52c7818674e6c9ac04e14c1dababea8c233ad590964bf983",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E7%91%9E%E8%8E%89%E5%A8%85/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/艾瑞莉娅/面包师傅.png",
+      "sha256": "7f9e4dcd0a794856019bc398fa39297e372cfd2d19f6ad449f5ec8b2cf47170d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E7%91%9E%E8%8E%89%E5%A8%85/%E9%9D%A2%E5%8C%85%E5%B8%88%E5%82%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/艾瑞莉娅/原皮.png",
+      "sha256": "84beac7cc78b62d34fb55e9274811dba3ab57be8763d5b587d1527d506f6abe0",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E7%91%9E%E8%8E%89%E5%A8%85/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/艾希/海之歌.png",
+      "sha256": "37cc35f5c52886f05669597458e2718b7f745af4162eda69059aa63525a5270c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%89%BE%E5%B8%8C/%E6%B5%B7%E4%B9%8B%E6%AD%8C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/安蓓萨/原皮.png",
+      "sha256": "f4981d4d2401c76f2ddff339f27b5ff0937f8707aa4a8efc96eb7d1571fda4db",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%AE%89%E8%93%93%E8%90%A8/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/安妮/咖啡甜心.png",
+      "sha256": "09a4e51f149d6750d220e9b27fdfd3857401587d77406a7935d17332e5b10fe3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%AE%89%E5%A6%AE/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/奥莉安娜/星之守护者.png",
+      "sha256": "b4dbb48127bf29fc05393691f5cce3917d63800adc9f223fbabe8120a3a40eec",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%A5%E8%8E%89%E5%AE%89%E5%A8%9C/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卑尔维斯/星界圣母.png",
+      "sha256": "13be880af50e5b13abd82a07a09d4d2a2e2aaa60f54faa4df0894d31e4c4f3f7",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%91%E5%B0%94%E7%BB%B4%E6%96%AF/%E6%98%9F%E7%95%8C%E5%9C%A3%E6%AF%8D.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卑尔维斯/原皮.png",
+      "sha256": "5d5e74e0eb36168e16fc51926b415f50ca389185e063424eaabdbae0dddff08d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%91%E5%B0%94%E7%BB%B4%E6%96%AF/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/贝蕾亚/战斗学院.png",
+      "sha256": "0f92763167919b788394174e56be2aa9e71157fb29d7ede1a1e5ec0c8d54fc1b",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%B4%9D%E8%95%BE%E4%BA%9A/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/波比/咖啡甜心.png",
+      "sha256": "d65bfdf6ad30bb757ba5113c268f00d648530a989f3a28e06bfdc16f9760337a",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B3%A2%E6%AF%94/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/波比/星之守护者.png",
+      "sha256": "b4ea2428a6208eab62c7bdeda10378c54f90c4c03ebd25aa126c89bc862cd9ea",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B3%A2%E6%AF%94/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/崔丝塔娜/驯龙炮手.png",
+      "sha256": "837f443c209bd55cc9fb66d7b869aeda8d3b297ba0305b05db71a5c09479b16f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B4%94%E4%B8%9D%E5%A1%94%E5%A8%9C/%E9%A9%AF%E9%BE%99%E7%82%AE%E6%89%8B.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/黛安娜/北极星.png",
+      "sha256": "a733f9bb7d49cd26f7c3c14836a3c08cdfc822bf6ffb8f3e358ec2021c5548e8",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%BB%9B%E5%AE%89%E5%A8%9C/%E5%8C%97%E6%9E%81%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/俄洛伊/慢炖海鲜意面掌锅人.png",
+      "sha256": "6418e100d68f0b72ffecd4c6205ec45cfc6aa4fd80e011781a884e7836e3c02e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BF%84%E6%B4%9B%E4%BC%8A/%E6%85%A2%E7%82%96%E6%B5%B7%E9%B2%9C%E6%84%8F%E9%9D%A2%E6%8E%8C%E9%94%85%E4%BA%BA.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/厄运小姐/女帝.png",
+      "sha256": "e2f763bf40cdd5a2b378ea6f44dc2814908f00c8eae792067218ccf14afb6d5f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8E%84%E8%BF%90%E5%B0%8F%E5%A7%90/%E5%A5%B3%E5%B8%9D.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/厄运小姐/星之守护者.png",
+      "sha256": "9347ef97ca08d34d9d1c1b520231ac11c81041fe889f50241ed50d6257032b7f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8E%84%E8%BF%90%E5%B0%8F%E5%A7%90/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/厄运小姐/泳池派对.png",
+      "sha256": "8ed1a5e496a363a50273a8efc76e082b3600d3722096690139a9978deab594c1",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8E%84%E8%BF%90%E5%B0%8F%E5%A7%90/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/菲奥娜/女校长.png",
+      "sha256": "1870b25f5b232dd9a43bd48a74540efff516aa8fedb65964a34d6d76b8c3e373",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8F%B2%E5%A5%A5%E5%A8%9C/%E5%A5%B3%E6%A0%A1%E9%95%BF.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/菲奥娜/泳池派对.png",
+      "sha256": "cffa59a5222fe0c2c7a67bf8667d4ae88404d99d1fedd9c9a2ab61fbf75e4546",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8F%B2%E5%A5%A5%E5%A8%9C/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/格温/咖啡甜心.png",
+      "sha256": "e2208f16b9f608bde9d6b3033c35401598c2507df30097ae221a98e1c149c829",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%A0%BC%E6%B8%A9/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/格温/星之守护者.png",
+      "sha256": "688f0feb436b1e33583e23b9b50cdd5eed0f045ce513bf97b2ce615674954a74",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%A0%BC%E6%B8%A9/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/格温/原皮.png",
+      "sha256": "e1ff8018dd2bd60ee7aa110d65a37040cf2855a6eeb16fd80f898d92b2fb954c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%A0%BC%E6%B8%A9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/迦娜/星之守护者.png",
+      "sha256": "f04e8862ede01d900595c45ce73e465f858551c1c7fc3a0eb67ff9b91689ae1c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%BF%A6%E5%A8%9C/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/婕拉/灵魂莲华.png",
+      "sha256": "e4291d4330e1885c52fdc0dff0d0facbd84e9a17b17b69d196cf9ce499ff7006",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A9%95%E6%8B%89/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/金克丝/海之歌.png",
+      "sha256": "67258215dc6e104cd462368f0f981f43f33950fd01e14d8613aabc68f065d0fb",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%87%91%E5%85%8B%E4%B8%9D/%E6%B5%B7%E4%B9%8B%E6%AD%8C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/金克丝/咖啡甜心.png",
+      "sha256": "16aed21a929cc53c466844e2dc49d0509bb420e606589d79dec0c78444e57948",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%87%91%E5%85%8B%E4%B8%9D/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/金克丝/星之守护者.png",
+      "sha256": "7151ff8724819f6098d358f15e7120dbbfc35d53f4b0cad5432b5e2b7be7d2cb",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%87%91%E5%85%8B%E4%B8%9D/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡尔玛/灵魂莲华.png",
+      "sha256": "2975f90fb80d6607876e0de7a0aacd1467569893d3c185b5a716d79158358da1",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E5%B0%94%E7%8E%9B/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡尔玛/原皮.png",
+      "sha256": "0d2c293da544678b4b32b167ddbcb72800895f2ed2135ac142f68259a451a410",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E5%B0%94%E7%8E%9B/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡莉丝塔/原皮.png",
+      "sha256": "45e4fbd161d839107ccf7b969cabfd7ea1f9d0372bdfb56143f8bc837bbb816c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E8%8E%89%E4%B8%9D%E5%A1%94/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡蜜尔/北极星钢影.png",
+      "sha256": "84c25903acbcc4e075871d070324196806ab0fe600ee83614083499f16bd2276",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E8%9C%9C%E5%B0%94/%E5%8C%97%E6%9E%81%E6%98%9F%E9%92%A2%E5%BD%B1.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡莎/星之守护者.png",
+      "sha256": "fddd38252eb938b877eace13a2b1520d07e9031392dcf5eec74af90b801ad553",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E8%8E%8E/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡莎/KDA.png",
+      "sha256": "20301d19da8959ec0abbcbb03b3a5071351e25af1fefea8908d0f5ef3851d448",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E8%8E%8E/KDA.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡特琳娜/黑色玫瑰假面舞会.png",
+      "sha256": "ebfe4a20d35f6ef128574a2a1f9fa52da3292f8a265b7848248978b491672e57",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C/%E9%BB%91%E8%89%B2%E7%8E%AB%E7%91%B0%E5%81%87%E9%9D%A2%E8%88%9E%E4%BC%9A.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡特琳娜/战斗学院.png",
+      "sha256": "db7810b6c809528b93d2a0a0a42430748e3ef8ce54bd4761fa7b07ad207526db",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/卡西奥佩娅/灵魂莲华.png",
+      "sha256": "d0cfb7c4ff97f7bbb72479a8760b0cef67c261a28878f6c47cbaff2a0f6aaf7b",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%A1%E8%A5%BF%E5%A5%A5%E4%BD%A9%E5%A8%85/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/凯尔/灵魂莲华.png",
+      "sha256": "a63ca6ca235b444cd8f2a9c0c8b8c72e2704dce8a36461e0a78f0f4a75e687db",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%87%AF%E5%B0%94/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/凯特琳/怦然心动.png",
+      "sha256": "94c0b770001adaba76c70fdc2bcd8ef391886de4558882ffc570b837ddce6d7f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%87%AF%E7%89%B9%E7%90%B3/%E6%80%A6%E7%84%B6%E5%BF%83%E5%8A%A8.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/凯特琳/泳池派对.png",
+      "sha256": "2e9962246e640507fbf3e6ef2fbad688e4f4c7fa741593ffbdd0a4ea0aa65312",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%87%AF%E7%89%B9%E7%90%B3/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/凯特琳/战斗学院.png",
+      "sha256": "eac8416d84634fe3f0dbeef29c367aefbd41eb3e6d52118898c4df858c6cba51",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%87%AF%E7%89%B9%E7%90%B3/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/奎因/星之守护者.png",
+      "sha256": "7ef9718f8e1469d4e5e72575a90280ec98fb31388b698f77a0d8a4ebf042bf98",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%8E%E5%9B%A0/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/拉克丝/星之守护者.png",
+      "sha256": "b1a01fe90c214e4cb959edbb0bbdc8c34f88684bbf4cd7c48a7b1b8d26217409",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%8B%89%E5%85%8B%E4%B8%9D/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/拉克丝/至臻_战斗学院.png",
+      "sha256": "5ff98a9b1b3bde3842565fd53bc05c481a60003795cd8bc7c901b5035f02abbf",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%8B%89%E5%85%8B%E4%B8%9D/%E8%87%B3%E8%87%BB_%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/乐芙兰/原皮.png",
+      "sha256": "acd3afef7dc63da474be7a4dbd24ec75d36847d7e4e734577139e0df157dd044",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%B9%90%E8%8A%99%E5%85%B0/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/乐芙兰/执事.png",
+      "sha256": "137749977729fb0d7583e07900355ed1a6b8a0711937da068754c0cda8b9e091",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%B9%90%E8%8A%99%E5%85%B0/%E6%89%A7%E4%BA%8B.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/雷克塞/原皮.png",
+      "sha256": "f7c673e014f73733acffd60917347ee5bee1519ce789584ea804d1507ffc33be",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%9B%B7%E5%85%8B%E5%A1%9E/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/蕾欧娜/泳池派对.png",
+      "sha256": "7d1b1e5c71e983a2f448ffb4f2b8e9f032f8567caf850c5cde120052e6a6f447",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%95%BE%E6%AC%A7%E5%A8%9C/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/蕾欧娜/至臻_战斗学院.png",
+      "sha256": "14cb8018657fcb031bc0a093383626d41daffadf4b2f48148755c42baa872d34",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%95%BE%E6%AC%A7%E5%A8%9C/%E8%87%B3%E8%87%BB_%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/丽桑卓/至臻_青花瓷.png",
+      "sha256": "6f7719ecb2e5d816621f456e3565aea2ff2c427eb5fba309a2f53da6ee09770f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%B8%BD%E6%A1%91%E5%8D%93/%E8%87%B3%E8%87%BB_%E9%9D%92%E8%8A%B1%E7%93%B7.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/莉莉娅/灵魂莲华.png",
+      "sha256": "afce29eeb6613d090c12cd78d44263cdba6fc5ed61708fcf79364a86a7814799",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8E%89%E8%8E%89%E5%A8%85/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/莉莉娅/原皮.png",
+      "sha256": "a26c61d032ee2aeeaa7f00cf9d73cef8c37b039d53cd032f686f2d426bf3ffc9",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8E%89%E8%8E%89%E5%A8%85/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/烈娜塔·戈拉斯克/黑色玫瑰假面舞会.png",
+      "sha256": "d09b5e5b4bc82b3a9cf7dc49d6d8d58c5e3807ee872361876d0c8ccf410c4b53",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%83%88%E5%A8%9C%E5%A1%94%C2%B7%E6%88%88%E6%8B%89%E6%96%AF%E5%85%8B/%E9%BB%91%E8%89%B2%E7%8E%AB%E7%91%B0%E5%81%87%E9%9D%A2%E8%88%9E%E4%BC%9A.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/烈娜塔·戈拉斯克/原皮.png",
+      "sha256": "93b8c8f90d23ba5e162e532acbf8e7362d0d6ff03143c4c912e872672e7cd292",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%83%88%E5%A8%9C%E5%A1%94%C2%B7%E6%88%88%E6%8B%89%E6%96%AF%E5%85%8B/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/璐璐/咖啡甜心.png",
+      "sha256": "0a038382ef1e8d55aaa00997409cfda249a77d8651eba0ef1db76bf6230fed3e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%92%90%E7%92%90/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/璐璐/星之守护者.png",
+      "sha256": "b26a952e857473f41d0d518634971e6cc2b9e808989a26ef47e4dc841cc47458",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%92%90%E7%92%90/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/璐璐/泳池派对.png",
+      "sha256": "f05b1ed2ba65510319e0c008dff9f325506c882fe148c4df3d2acd567297ce81",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%92%90%E7%92%90/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/梅尔/双城之战.png",
+      "sha256": "08d3596387f499a7fa73976a146a3a5f70baf2690a35d0118c087d621b096dff",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%A2%85%E5%B0%94/%E5%8F%8C%E5%9F%8E%E4%B9%8B%E6%88%98.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/梅尔/至臻_北极星.png",
+      "sha256": "7e88ba09d20eae8eb43bc95d536de66cd09eb06dc0db3ca4e12f10ed738228d3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%A2%85%E5%B0%94/%E8%87%B3%E8%87%BB_%E5%8C%97%E6%9E%81%E6%98%9F.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/莫甘娜/灵魂莲华.png",
+      "sha256": "12b3e14561341ef59b1d4ac294acbc4719e50909718cadd58d869d809761feba",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8E%AB%E7%94%98%E5%A8%9C/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/莫甘娜/星之吞噬者.png",
+      "sha256": "ddd022e43d8d3d3546d7d1756995b3b876b339202087e1152a58cf399afa3cf0",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8E%AB%E7%94%98%E5%A8%9C/%E6%98%9F%E4%B9%8B%E5%90%9E%E5%99%AC%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/纳亚菲利/原皮.png",
+      "sha256": "76db5dda46cea4f9aa20717b3c9a62d15bbd2ce2bb83b1d3e36cd24331f9ff25",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%BA%B3%E4%BA%9A%E8%8F%B2%E5%88%A9/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/娜美/虎鲸姬.png",
+      "sha256": "b4abc940e20b36c515b57879da83e44ca667f067b31d22dc35dbaa396dff10a4",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A8%9C%E7%BE%8E/%E8%99%8E%E9%B2%B8%E5%A7%AC.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/奈德丽/海之歌.png",
+      "sha256": "1669c74f51ba9bd04dc069722575e07c5b41c82c7d0804cd27781d105e511227",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%88%E5%BE%B7%E4%B8%BD/%E6%B5%B7%E4%B9%8B%E6%AD%8C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/妮蔻/咖啡甜心.png",
+      "sha256": "3a2dbacb66213197f5dc3c5ce3579355205f7b7ac80b7b7bb4176fedc5257936",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A6%AE%E8%94%BB/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/妮蔻/星之守护者.png",
+      "sha256": "054f506c1404f88033a132a27a46e6602c573f32fa7676ccfb823aae02d0fc8d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A6%AE%E8%94%BB/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/尼菈/星之守护者.png",
+      "sha256": "c59e86138d00489bcf068df632ff37d889bc32acff984045cb39353046138df8",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B0%BC%E8%8F%88/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/尼菈/原皮.png",
+      "sha256": "491bb6d38343952aa3c21c363f456fcccd87546f164058f07e05b5fa862eea1b",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B0%BC%E8%8F%88/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/奇亚娜/至臻_战斗学院.png",
+      "sha256": "02e6c91be1a278ef9cb5eec454c61c7a6f07dcdf7d60a83762bffaf0e555996c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%87%E4%BA%9A%E5%A8%9C/%E8%87%B3%E8%87%BB_%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/奇亚娜/至臻_真实伤害.png",
+      "sha256": "66ec6ce805745dc281d822046fafab562cccaea365a4a70caf0fdec69795f301",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A5%87%E4%BA%9A%E5%A8%9C/%E8%87%B3%E8%87%BB_%E7%9C%9F%E5%AE%9E%E4%BC%A4%E5%AE%B3.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/千珏/灵魂莲华.png",
+      "sha256": "14fd783640b59794a5134d323ef8b004fa0204a0d1e9571d99e89a4d0d7ac0d3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%8D%83%E7%8F%8F/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/芮尔/星之守护者.png",
+      "sha256": "e01c2728ec5fedbd85dafe790b0dbe539f08f61b35de943b2a865c0b8f83be87",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8A%AE%E5%B0%94/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/锐雯/光明哨兵.png",
+      "sha256": "ad51fd09f58ed1384d1622ec2d63b34655a4a459ae26a43e45d0417da9980286",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%94%90%E9%9B%AF/%E5%85%89%E6%98%8E%E5%93%A8%E5%85%B5.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/锐雯/兔女郎.png",
+      "sha256": "d549c76fda00018406c5d4a166185a99a8d8cd4ac3f83681320770dc5c82f5fe",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%94%90%E9%9B%AF/%E5%85%94%E5%A5%B3%E9%83%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/萨勒芬妮/心之歌.png",
+      "sha256": "0028891bd3e96f0ffe39f03a1a149c02c21c2eb379cc715fbd040f7924d278b8",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%90%A8%E5%8B%92%E8%8A%AC%E5%A6%AE/%E5%BF%83%E4%B9%8B%E6%AD%8C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/萨勒芬妮/星之守护者.png",
+      "sha256": "a61d355b81aade13ba5cabf5c24c7d87a71181c894d96457bc78d21715801195",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%90%A8%E5%8B%92%E8%8A%AC%E5%A6%AE/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/萨勒芬妮/至臻_海之歌.png",
+      "sha256": "1de9034c27f15e44a4e5ac7c959e29c21ab88d31c40604981ac06f9a20ac4505",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%90%A8%E5%8B%92%E8%8A%AC%E5%A6%AE/%E8%87%B3%E8%87%BB_%E6%B5%B7%E4%B9%8B%E6%AD%8C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/赛娜/星之守护者.png",
+      "sha256": "2bad6b1cbcca6202a26d52d95d21ae271aaf72d58656840171d23b635142fc5b",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%B5%9B%E5%A8%9C/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/赛娜/真实伤害.png",
+      "sha256": "55b287cd491d23712235037f92bd7eec1f3ecada15a277d5485be1ef5a398204",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%B5%9B%E5%A8%9C/%E7%9C%9F%E5%AE%9E%E4%BC%A4%E5%AE%B3.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/瑟庄妮/原皮.png",
+      "sha256": "3587faab2eeca71e872aa437b95a4c456b4fd0b4ed8d9a9f975141472b74028d",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%91%9F%E5%BA%84%E5%A6%AE/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/莎弥拉/黑色玫瑰假面舞会.png",
+      "sha256": "c8a46db9d991bf5296a17bb94a9f35e34ba9c899ec03bb737f24581c3e5c9fa2",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8E%8E%E5%BC%A5%E6%8B%89/%E9%BB%91%E8%89%B2%E7%8E%AB%E7%91%B0%E5%81%87%E9%9D%A2%E8%88%9E%E4%BC%9A.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/莎弥拉/战斗学院.png",
+      "sha256": "005b4ae06037f0601644d75e5d645dc6f680c1644d910f2c491209942ce8c649",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8E%8E%E5%BC%A5%E6%8B%89/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/娑娜/莲华温泉.png",
+      "sha256": "b720286892f553ff739452cde392a5f7a1bc64291f10b810d911be08f07a2dac",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A8%91%E5%A8%9C/%E8%8E%B2%E5%8D%8E%E6%B8%A9%E6%B3%89.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/娑娜/星之守护者.png",
+      "sha256": "636ee978a89715067f5da6e416c6199fe86b6222c125289400d2074e7014fbe8",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A8%91%E5%A8%9C/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/娑娜/DJ娑娜.png",
+      "sha256": "307b3650dc66d829601b1d48ddae4aa79486330a99bb113bc29b3d3ba11c38b3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A8%91%E5%A8%9C/DJ%E5%A8%91%E5%A8%9C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/索拉卡/海之歌.png",
+      "sha256": "5046178b382924dd9b0a0f6bbd7a0de7a6b561f43e1cb12cec5ddb65d64a48fe",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%B4%A2%E6%8B%89%E5%8D%A1/%E6%B5%B7%E4%B9%8B%E6%AD%8C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/索拉卡/咖啡甜心.png",
+      "sha256": "41ca9604d191f6ae32ab784e8188e20695a86b74b39ee14289f3006c557e5ca3",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%B4%A2%E6%8B%89%E5%8D%A1/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/索拉卡/星之守护者.png",
+      "sha256": "782f74c92f3acc0a80a29a693f1d01bed0da9271e25403ec923eb651677ba511",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E7%B4%A2%E6%8B%89%E5%8D%A1/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/塔莉垭/星之守护者.png",
+      "sha256": "69823bb134b26d3d3083c0500c40c6160cb10f98f641c889c1f810a7d82f2ed2",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A1%94%E8%8E%89%E5%9E%AD/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/塔莉垭/泳池派对.png",
+      "sha256": "a7654ec29e7cbf6fad3e49e96e7534f12246a4a7e336b5b7a1cbbc74d8beca67",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%A1%94%E8%8E%89%E5%9E%AD/%E6%B3%B3%E6%B1%A0%E6%B4%BE%E5%AF%B9.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/薇恩/光明哨兵.png",
+      "sha256": "22388ca79e38f9d242ed879b43baac37234edeb0ae966ef5390ed563bbc73789",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%96%87%E6%81%A9/%E5%85%89%E6%98%8E%E5%93%A8%E5%85%B5.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/薇古丝/观星者.png",
+      "sha256": "e3ec9b892f8dc2ef74b34d6ab9ad05dfd03f9be1e82a9753bbdb7666e2ddb47c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%96%87%E5%8F%A4%E4%B8%9D/%E8%A7%82%E6%98%9F%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/蔚/意乱情迷.png",
+      "sha256": "87a84c795dd9559e1c755c16638ae2251fe3ac49e4afa8919d78b415f3f09840",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%94%9A/%E6%84%8F%E4%B9%B1%E6%83%85%E8%BF%B7.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/希瓦娜/玉剑传说.png",
+      "sha256": "3706c6898c8143f1756baa7317083baa77de08c3265f8c82deb8a8abc6ebb628",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B8%8C%E7%93%A6%E5%A8%9C/%E7%8E%89%E5%89%91%E4%BC%A0%E8%AF%B4.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/希维尔/咖啡甜心.png",
+      "sha256": "82cc212db0dfc982b759fea9d36fb95a356e4f0478f32ff1617eb17b29b2bdca",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B8%8C%E7%BB%B4%E5%B0%94/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/希维尔/送披萨的小姐姐.png",
+      "sha256": "2f4fe3bdd1b40a9d73e22872946d17003c995c168821c8839a4bafee371a925c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E5%B8%8C%E7%BB%B4%E5%B0%94/%E9%80%81%E6%8A%AB%E8%90%A8%E7%9A%84%E5%B0%8F%E5%A7%90%E5%A7%90.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/霞/熠_星之守护者.png",
+      "sha256": "3906a9c885e8d062b8dc4dc687e77977eef4d769916236ca6b6d1312d8aea3fe",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%9C%9E/%E7%86%A0_%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/霞/战斗学院.png",
+      "sha256": "ff7f192c0a9375d7c18723d2aef76c46eab5138dec20296c5ecfe89e0e68b47b",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E9%9C%9E/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/辛德拉/灵魂莲华.png",
+      "sha256": "e305e6d804fc99f6100be93f4be8485c0f22c190ca82fdab993683c55f79031e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%BE%9B%E5%BE%B7%E6%8B%89/%E7%81%B5%E9%AD%82%E8%8E%B2%E5%8D%8E.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/辛德拉/至臻_星之守护者.png",
+      "sha256": "7b61be7d520eee1c63a30adb42f73d13fa27cab4ba03b774e406ccc6efc324b6",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%BE%9B%E5%BE%B7%E6%8B%89/%E8%87%B3%E8%87%BB_%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/伊芙琳/KDA.png",
+      "sha256": "5328c4a37dbf6db19bc0888efff8d65258c42b7f3fdc27976024f22ed146b5fc",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BC%8A%E8%8A%99%E7%90%B3/KDA.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/伊莉丝/黑色玫瑰假面舞会.png",
+      "sha256": "3aeb666a8a30dc4cef82f463cea2976e73d04e99355cc404fc300a9b7b5ae5f2",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BC%8A%E8%8E%89%E4%B8%9D/%E9%BB%91%E8%89%B2%E7%8E%AB%E7%91%B0%E5%81%87%E9%9D%A2%E8%88%9E%E4%BC%9A.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/伊莉丝/原皮.png",
+      "sha256": "53b19343a63b8b00baf22085c845a3b393f62a85b8272717f3834809d08d3bac",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BC%8A%E8%8E%89%E4%B8%9D/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/悠米/咖啡甜心.png",
+      "sha256": "04cb4d3e0438ee6b7dc5d7e127f214872859559469c9b18a767a4970c0cbd6ed",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%82%A0%E7%B1%B3/%E5%92%96%E5%95%A1%E7%94%9C%E5%BF%83.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/悠米/战斗学院.png",
+      "sha256": "902c5fd0a7682cc397a9bd80661b022e87c63a5624553b548525f39616a620f8",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%82%A0%E7%B1%B3/%E6%88%98%E6%96%97%E5%AD%A6%E9%99%A2.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/芸阿娜/莲华温泉.png",
+      "sha256": "be85571963d096ce9e768880ea1039e0cc05b01f615a45b134c317edf54f6e2f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8A%B8%E9%98%BF%E5%A8%9C/%E8%8E%B2%E5%8D%8E%E6%B8%A9%E6%B3%89.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/芸阿娜/原皮.png",
+      "sha256": "f74f646cfeabdd2d097e2b939d9a411c7a3f54a6b72a52a6abe418e76ef1fc49",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E8%8A%B8%E9%98%BF%E5%A8%9C/%E5%8E%9F%E7%9A%AE.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/泽丽/海之歌.png",
+      "sha256": "2072be9984379cdffd16b63d6a624f75c48eaf354bfdb7d24fd6ef7450e5ec1c",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E6%B3%BD%E4%B8%BD/%E6%B5%B7%E4%B9%8B%E6%AD%8C.png"
+    },
+    {
+      "path": "src/瓦罗兰/文档/角色头像/主要角色/佐伊/星之守护者.png",
+      "sha256": "9607d84491487b7687f1d541a68b6ec62a8d983d86de24dcadf24ae858e04dbf",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/93a099dca30fc76cd3e0ab0771a50e6e2e8473c5/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BD%90%E4%BC%8A/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
     }
   ]
 }

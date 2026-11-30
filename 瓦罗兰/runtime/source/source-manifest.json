@@ -1744,8 +1744,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/desktop-fullscreen.ts",
-      "sha256": "68b51b03d30ab54ee12ad5c56e757ceb947d008af5635bc3ea62e504e6166d57",
-      "bytes": 3590
+      "sha256": "3d489c624cc04bd4f1aa969f740d65f265bf56c340382a3d4fb66a1d229f8fab",
+      "bytes": 4967
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/desktop-sizing.ts",
@@ -1761,6 +1761,11 @@
       "path": "src/瓦罗兰/界面/桌面端/utils/gameplay-modal-size.ts",
       "sha256": "5b1bcbe2d11ce41c4859e0b5b761094639946a39fe0f07abf38cb80726fe4a94",
       "bytes": 343
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/utils/host-fullscreen-overlays.ts",
+      "sha256": "22ced0a4286456a56b272c44c7e757b1a4fc4563ff54995220fc17540fb11137",
+      "bytes": 6435
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/map-assets.ts",

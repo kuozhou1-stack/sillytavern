@@ -1,14 +1,14 @@
 {
   "format": "瓦罗兰外置设定清单/1",
-  "版本": "81bd3bf4380f5eb2",
+  "版本": "2a7882d1f512ce0c",
   "stats": {
     "areas": 15,
     "locations": 42,
     "buildings": 134,
     "totalPlaceNodes": 176,
     "organizations": 20,
-    "avatarHeroes": 0,
-    "avatarImages": 0
+    "avatarHeroes": 173,
+    "avatarImages": 252
   },
   "files": {
     "geography": {
@@ -25,6 +25,11 @@
       "path": "组织/四象限组织.json",
       "sha256": "b4caa4386c0b1f8fc56649fc76ff404bcce95600247bd97fe13aa6e721c61f67",
       "bytes": 79267
+    },
+    "avatars": {
+      "path": "头像/头像清单.json",
+      "sha256": "9396533e6187cee3853e35a2ccb0f68739ac5a66745c3065809218183d54f789",
+      "bytes": 30880
     }
   }
 }

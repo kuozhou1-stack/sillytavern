@@ -1679,8 +1679,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/system/SystemDataDrawer.vue",
-      "sha256": "c183c932ada0da27753dcffa961eeefa311e10ab75bc4c0edf14c289c4d8e9c7",
-      "bytes": 10916
+      "sha256": "e6f3e29c85fd968b7ad914ad8ba700c243d7ae222532427991051dd76a3e2869",
+      "bytes": 11065
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/world/WorldBar.vue",
@@ -1879,8 +1879,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/atmosphere.ts",
-      "sha256": "af188d3e87e8b7a31e96b63604f900a3f5477a8b2298bf7aff0f08613da1e25d",
-      "bytes": 2396
+      "sha256": "f1c97e941f4a70ddf99a54f9a34cf1d88e5044626c72cfdf8ab9547d54cfc27d",
+      "bytes": 2346
     },
     {
       "path": "src/瓦罗兰/运行/bandle-map.ts",
@@ -1939,8 +1939,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/chat-persistence.ts",
-      "sha256": "0eb7928875869e189a5f2b623b1697c9e23b9f5cb4fa37f2ccfee222f76d350c",
-      "bytes": 13042
+      "sha256": "4c3c4b2121dd5cc86d44ac7dc9ccedb14bf13a028b2b36c8190496d296ee3d53",
+      "bytes": 17060
     },
     {
       "path": "src/瓦罗兰/运行/commissions.ts",
@@ -2009,8 +2009,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/native.ts",
-      "sha256": "5df30b117945f9d95e3e3a6f4d111028f7c325a32779d6f36447b27c29786ded",
-      "bytes": 1491
+      "sha256": "ddadc577a65baed14cac40c68c9625beb8604813b1c5051a9d3ba438baf7130b",
+      "bytes": 1752
     },
     {
       "path": "src/瓦罗兰/运行/generation/preset-native.js",
@@ -2049,8 +2049,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "595fb078c0362356525f49fdf9b68f8214f7627783a33d1fa0db7fc458a622f9",
-      "bytes": 201155
+      "sha256": "bb6df92b3a6ada59919ce40a0739ce85f595e2ba1846656ae23ea6d6e3b38db0",
+      "bytes": 201942
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",
@@ -2159,8 +2159,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/prompt-context.ts",
-      "sha256": "bc35cdcde8e96e7b204e9fb989a248ae7bb1a0847ed8d08cb0f5638a7bca3862",
-      "bytes": 21528
+      "sha256": "f62a6e32131fcd2305a93aa44b50bdba1730cf4d8bccafe016bc1f644cc396bf",
+      "bytes": 21500
     },
     {
       "path": "src/瓦罗兰/运行/prompts.ts",
@@ -2189,8 +2189,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/settings.ts",
-      "sha256": "6a31874111109680a46250b8ebbf709610bf35e20639c4a7bd9bf270642bf04a",
-      "bytes": 15738
+      "sha256": "179788fcf79cc87491316d87c085fc4eed422314621c6520c00c5c84c51ff392",
+      "bytes": 15691
     },
     {
       "path": "src/瓦罗兰/运行/settlement.ts",
@@ -2199,8 +2199,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/shared-preferences.ts",
-      "sha256": "7ebd56b9b12b542326258dc7d4d8bc0ecf89d80aede537c50ac49588df0776e2",
-      "bytes": 2548
+      "sha256": "946c50150060ee2d3256ac27a7512098d55a4fb3a13d8cdc7f8ac4beee006c39",
+      "bytes": 2495
     },
     {
       "path": "src/瓦罗兰/运行/source-context.ts",
@@ -2209,8 +2209,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/story-backup.ts",
-      "sha256": "8a8ea08c8a394e372fcf524c8972c74ce2f2e0e9bdaa2adc7c28158f9fa5eb25",
-      "bytes": 4148
+      "sha256": "6c22ca77bee0478fee48595a0281f542f80981239d4cce38835cc1e2ac015148",
+      "bytes": 5173
     },
     {
       "path": "src/瓦罗兰/运行/tasks.ts",
@@ -2219,8 +2219,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/tavern-fetch.ts",
-      "sha256": "5544fdea344bc86418a390a6bc296443c34a75ed1ed0c9efb8ef5a098a849f51",
-      "bytes": 408
+      "sha256": "3ea6606312194ef88d88607961c0e5fffeae96452137511c342c264c10b4d285",
+      "bytes": 784
     },
     {
       "path": "src/瓦罗兰/运行/update-receipt.ts",

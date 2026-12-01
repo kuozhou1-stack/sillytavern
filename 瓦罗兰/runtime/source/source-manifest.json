@@ -244,28 +244,28 @@
     },
     {
       "path": "src/瓦罗兰/世界书/世界观/05-四季盛典与年度节律.yaml",
-      "sha256": "960388d75663e158c515a04f80bc7fdcd9806da509a31fb480544b2de7ca797c",
-      "bytes": 5068
+      "sha256": "89e071201874e7184619d5abc7091560773ae91c00f720755a1c8fa011cd874a",
+      "bytes": 5072
     },
     {
       "path": "src/瓦罗兰/世界书/危机/01-三线活跃度标尺与碰撞格局.yaml",
-      "sha256": "acadb2ea5b2cf3be53670a087304bfef13d84c3ebdf790caa5967f7c34419262",
-      "bytes": 5430
+      "sha256": "b252326cabb1b7a2aa5613cda5ff9db8b2951bbea4f9cd386d1103b80b95da71",
+      "bytes": 5434
     },
     {
       "path": "src/瓦罗兰/世界书/危机/02-虚空入侵线.yaml",
-      "sha256": "394b29d54a10be456bd50c0bc33fb2a1fe042f77e909bad78410f72ca13c05f7",
-      "bytes": 2843
+      "sha256": "018daee87c1f789fcbf674f80edc31e056b0af4db965b1a01d025146eed9b463",
+      "bytes": 2847
     },
     {
       "path": "src/瓦罗兰/世界书/危机/03-暗星入侵线.yaml",
-      "sha256": "6e2a28916f05cfe89a474eb95a788ea9d3b256b577521ed8277b45a39b1ee0b9",
-      "bytes": 2658
+      "sha256": "5a3487c0681b7f1d8ac798c45dd0fd59182a7c483f5541570a221df5d3fc5b23",
+      "bytes": 2662
     },
     {
       "path": "src/瓦罗兰/世界书/危机/04-星陨侵蚀线.yaml",
-      "sha256": "fca27b7e4f09cc89158e7f60e6aa69a53f2079ced7fb3d847e65a0e71da6d2a1",
-      "bytes": 2779
+      "sha256": "0bdf24b2c0ea4fbf01b187215d92576922cea375b985d241a5e9d2931c705221",
+      "bytes": 2783
     },
     {
       "path": "src/瓦罗兰/世界书/危机/05-本土暗面危机源.yaml",
@@ -284,8 +284,8 @@
     },
     {
       "path": "src/瓦罗兰/世界书/变量/变量更新规则.yaml",
-      "sha256": "7332197b4e0e1383ea3384d7eab4e1a3437925e0f44726c5b0ba3b3b30fba778",
-      "bytes": 30898
+      "sha256": "e7e82c0c7be4e5f77dca2b200b05bfd2871a3a983a49adb2289ce8e34e75a0c3",
+      "bytes": 31211
     },
     {
       "path": "src/瓦罗兰/世界书/变量/变量输出格式.yaml",
@@ -294,8 +294,8 @@
     },
     {
       "path": "src/瓦罗兰/世界书/系统/01-奇遇系统（动态开关）.yaml",
-      "sha256": "eec9184e2eae3150339db0c89478f4e9cbeea294d337d23c3d1a78a592c9072b",
-      "bytes": 2559
+      "sha256": "3d9857931f10031982a9a984a0a30272c7b3c9ac66ad3c1524317dc95211cef3",
+      "bytes": 2563
     },
     {
       "path": "src/瓦罗兰/世界书/系统/02-传奇装备与奇货体系.yaml",
@@ -339,8 +339,8 @@
     },
     {
       "path": "src/瓦罗兰/外置设定/manifest.json",
-      "bytes": 981,
-      "sha256": "1d8674a320177e50194b11a19bae31b712d9a97574132124c655bf62e40b0e63"
+      "sha256": "1d8674a320177e50194b11a19bae31b712d9a97574132124c655bf62e40b0e63",
+      "bytes": 981
     },
     {
       "path": "src/瓦罗兰/外置设定/地点/区域与地图.json",
@@ -354,8 +354,8 @@
     },
     {
       "path": "src/瓦罗兰/外置设定/头像/头像清单.json",
-      "bytes": 36438,
-      "sha256": "cee4549354d32ae3a27ee39cdad6838d5bde1c252fefa9e2dea1947706dc2204"
+      "sha256": "cee4549354d32ae3a27ee39cdad6838d5bde1c252fefa9e2dea1947706dc2204",
+      "bytes": 36438
     },
     {
       "path": "src/瓦罗兰/外置设定/组织/四象限组织.json",
@@ -364,18 +364,18 @@
     },
     {
       "path": "src/瓦罗兰/工具/同步外置设定.mjs",
-      "bytes": 27467,
-      "sha256": "c4c7f5e75923d5550508ad37f2a1b908ffc20454bd68b61bc67e2e49d6a09068"
+      "sha256": "c4c7f5e75923d5550508ad37f2a1b908ffc20454bd68b61bc67e2e49d6a09068",
+      "bytes": 27467
     },
     {
       "path": "src/瓦罗兰/工具/打包运行源码.mjs",
-      "bytes": 6820,
-      "sha256": "a50ec27dd94fb111d1e48c71903e0a149eb4b269f1f761657a78fd6d8a068758"
+      "sha256": "a50ec27dd94fb111d1e48c71903e0a149eb4b269f1f761657a78fd6d8a068758",
+      "bytes": 6820
     },
     {
       "path": "src/瓦罗兰/工具/构建.mjs",
-      "bytes": 10326,
-      "sha256": "5e384c1dbef10d1032b8d8a9d529a363ec75b636587908a3eed16eef80035276"
+      "sha256": "5e384c1dbef10d1032b8d8a9d529a363ec75b636587908a3eed16eef80035276",
+      "bytes": 10326
     },
     {
       "path": "src/瓦罗兰/工具/构建角色资源.cjs",
@@ -1248,76 +1248,6 @@
       "bytes": 12975
     },
     {
-      "path": "src/瓦罗兰/测试/修复宿主.cjs",
-      "sha256": "bfe12b8c7a82610b38cf772b7875e9cb893a8ef691f3ce7d10a64f214241d258",
-      "bytes": 17425
-    },
-    {
-      "path": "src/瓦罗兰/测试/卡内发送适配.spec.cjs",
-      "sha256": "8537c1ca36837fb19dfd1246f4453aa184f2d5f07257ba8a0fe304df39df402a",
-      "bytes": 34905
-    },
-    {
-      "path": "src/瓦罗兰/测试/双API流程.spec.cjs",
-      "sha256": "e6b811da222490f62e5d3f39a23eaa280833d8cd98fea2c3bb259e59b3c37073",
-      "bytes": 241345
-    },
-    {
-      "path": "src/瓦罗兰/测试/同层后续业务重放.spec.cjs",
-      "sha256": "92c19a486dd404a9a333d0e2e7612c64fb11d367a4d58575b6814a72ab8bfc46",
-      "bytes": 8352
-    },
-    {
-      "path": "src/瓦罗兰/测试/启动读取恢复.spec.cjs",
-      "sha256": "7e86de1e6070464ec2bbca4234166dbe367a645c6202b30bb00e5e73e7027a95",
-      "bytes": 4540
-    },
-    {
-      "path": "src/瓦罗兰/测试/夹具/外置设定.cjs",
-      "sha256": "17485a4b828a62df00d8b1bb28470669ceac5ec3f0889b715ce2ff29154bfb87",
-      "bytes": 782
-    },
-    {
-      "path": "src/瓦罗兰/测试/存档读取恢复.spec.cjs",
-      "sha256": "3b0f171363a2fd33da45ff231ab47dd72bf1538a7353364c25ab111876c21d36",
-      "bytes": 6015
-    },
-    {
-      "path": "src/瓦罗兰/测试/开局角色配额.spec.cjs",
-      "sha256": "9a2f0953a5f3b4612f260eb2664d5a1ddd0605f311a787cd1adc99efd06e4eb1",
-      "bytes": 17255
-    },
-    {
-      "path": "src/瓦罗兰/测试/开局选择阶段与回执.spec.cjs",
-      "sha256": "5cf89a999ccd03b88881d2e86da837e81b41661b1339cc4536a3001b560dfda5",
-      "bytes": 30827
-    },
-    {
-      "path": "src/瓦罗兰/测试/正文API与独立预设.spec.cjs",
-      "sha256": "33538a58503aad59ebe2762696f125ad4f03bfceb5ecfbe5dd226965a4e4f785",
-      "bytes": 9694
-    },
-    {
-      "path": "src/瓦罗兰/测试/生活更新夹具.cjs",
-      "sha256": "c5618127467d574847af4771a1857bfa21e5413fed7bacebdd651aa88f7158c3",
-      "bytes": 1135
-    },
-    {
-      "path": "src/瓦罗兰/测试/监听清理.spec.cjs",
-      "sha256": "bcef400cf5e6e250aec5f8a0c10f681dba3e6f6efe3c3b2f5e0e330769f30f06",
-      "bytes": 25778
-    },
-    {
-      "path": "src/瓦罗兰/测试/结构化回包夹具.cjs",
-      "sha256": "60005dba4dd46a8361d2d3409c0fafafc21ae3d96d48797361ef411adbaded7b",
-      "bytes": 1660
-    },
-    {
-      "path": "src/瓦罗兰/测试/通知展示与生命周期.spec.cjs",
-      "sha256": "aa76a327b769d7c5910fb579f2b69a62cbf3f13d92cffb74cb3f872bc2e81d09",
-      "bytes": 15699
-    },
-    {
       "path": "src/瓦罗兰/界面/character-management.ts",
       "sha256": "e5d67f61baa876ab9f45fb707e481abe4b62b79507054ee75f6863e8c72afdec",
       "bytes": 2085
@@ -1459,8 +1389,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/chat/MessageContent.vue",
-      "sha256": "8407c9dd61d56c6926486d28e1d2c6ae22434ec78b59c4b8682430f6f63b21a4",
-      "bytes": 6825
+      "sha256": "a1e71a653f5ed9f11eb5b48e86e553c54c70d96b7f1baa6808ef284cae9badf1",
+      "bytes": 6766
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/chat/MessageItem.vue",
@@ -1709,8 +1639,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/shared/CharacterAvatar.vue",
-      "bytes": 9626,
-      "sha256": "0c04f683679c5a224bb0a45de0d5e838aac41dc3ec1a33ba0b22eec85b5219ea"
+      "sha256": "0c04f683679c5a224bb0a45de0d5e838aac41dc3ec1a33ba0b22eec85b5219ea",
+      "bytes": 9626
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/shared/CharacterBatchImport.vue",
@@ -1864,8 +1794,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/message-display.ts",
-      "sha256": "382fb497379d08776b31fcadc98c83fcc025e07cf9de7ec3521d25935649a80f",
-      "bytes": 1072
+      "sha256": "5ed42bf6fc6958579029dde783fd91c3595c7be004f92c97fbd4be8b99ff8011",
+      "bytes": 1395
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/message-frame.ts",
@@ -1934,8 +1864,8 @@
     },
     {
       "path": "src/瓦罗兰/脚本/辅助API/index.ts",
-      "sha256": "a6650bdb7d552f68a66a938a3d3f5ae52a56736660add9208c50dfc40483ae89",
-      "bytes": 4025
+      "sha256": "c6265c6e39bd53e5eb164f4729a041accdb9cd4db5f682b48733f50b36697e63",
+      "bytes": 4252
     },
     {
       "path": "src/瓦罗兰/运行/archive.ts",
@@ -2014,8 +1944,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/commissions.ts",
-      "sha256": "3ae254dfc9a5493101f2ce3b65f6fe225368a36b81ddb8dee13a3d5d5887819f",
-      "bytes": 2537
+      "sha256": "0b11380d94f39f7fa986de5ec471c338074e6b95d0f212d6e7acace31f462336",
+      "bytes": 5747
     },
     {
       "path": "src/瓦罗兰/运行/commit-replay.ts",
@@ -2044,13 +1974,13 @@
     },
     {
       "path": "src/瓦罗兰/运行/ejs-worldbook.ts",
-      "sha256": "8c2c1ee30764bb091a5bc66fd74b8abe9358194750ba8d1d31ca3217b3a2c0e6",
-      "bytes": 27607
+      "sha256": "292d2db3e318c7ff955f0291e349d3154b1e28f4f5d89d24d71e85e9e29aeade",
+      "bytes": 28142
     },
     {
       "path": "src/瓦罗兰/运行/external-settings.ts",
-      "bytes": 19680,
-      "sha256": "e3b864579ca37573fba4653dab2341cc38bdc20e927f9d6c46f47e4d55914146"
+      "sha256": "e3b864579ca37573fba4653dab2341cc38bdc20e927f9d6c46f47e4d55914146",
+      "bytes": 19680
     },
     {
       "path": "src/瓦罗兰/运行/generation/SILLYTAVERN-LICENSE.txt",
@@ -2064,8 +1994,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/compat.ts",
-      "sha256": "0bb663e2af9b65d32979d0b1ed0e9bee3a0f7a599b31350746daba885c5eb4dc",
-      "bytes": 20640
+      "sha256": "99e71e310733c8d8c3e5a22a494940ea6065e5b9e23dc4bbfa8de6333d46952d",
+      "bytes": 20434
     },
     {
       "path": "src/瓦罗兰/运行/generation/data.ts",
@@ -2076,6 +2006,11 @@
       "path": "src/瓦罗兰/运行/generation/index.ts",
       "sha256": "2f80fdf8ad5ee5bfe97f71a6863a15033438f48ac860c51e98a9b8ab4a91c15a",
       "bytes": 3902
+    },
+    {
+      "path": "src/瓦罗兰/运行/generation/native-story.ts",
+      "sha256": "28e806dd1623d79d940a4ab0aa4288a20b3b68aa4dc52b097267f83872246b1e",
+      "bytes": 9726
     },
     {
       "path": "src/瓦罗兰/运行/generation/native.ts",
@@ -2104,8 +2039,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/response.ts",
-      "sha256": "2569e47b0362b0ff2a89d87ccdf080dc4dcc19a7d1912168244d433e0401e5f7",
-      "bytes": 33475
+      "sha256": "cb898e8bf85306298e088f56c65752cf5e6f2cd67eb98d0998bb41a34db86cf2",
+      "bytes": 33577
     },
     {
       "path": "src/瓦罗兰/运行/generation/world-info-source.js",
@@ -2124,13 +2059,13 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "977fd9600f9d81dfb86bb5e6157b181a592b192bbcfd49ec327587a14b696222",
-      "bytes": 199256
+      "sha256": "86f2f670143fa4fbe60510678dac447e0c561ba227e18b0a04beaf95b07e5310",
+      "bytes": 207741
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",
-      "sha256": "0f5b986e0c1fa45bcb26dc2b1ae986575aa640d59e8d36e22e2447aed608e8b8",
-      "bytes": 38127
+      "sha256": "999c7f5cd869b6620cddccc70f274478768de6bdfdfad14a5b74f2dda2cbdb25",
+      "bytes": 38419
     },
     {
       "path": "src/瓦罗兰/运行/map.ts",
@@ -2234,8 +2169,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/prompt-context.ts",
-      "sha256": "c0003b7397c976c3c61119c5df9eb8fd806771883415ff906abafe4ba5910143",
-      "bytes": 21664
+      "sha256": "ef376139e2e8cf18353d09f7f3f14e50fee75c5fc26f24d39e916a80fd821396",
+      "bytes": 25015
     },
     {
       "path": "src/瓦罗兰/运行/prompts.ts",
@@ -2324,8 +2259,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/variable-response.ts",
-      "sha256": "4f438bb2bbc730da59c8b4dcac3e998fcd5d6dcc03d9057af98411728a5dc068",
-      "bytes": 7137
+      "sha256": "c2e8ad495078bab18148afef03d6af667c1df70ff00e52838f957866a9bf9ef0",
+      "bytes": 7223
     },
     {
       "path": "src/瓦罗兰/运行/vertex.ts",
@@ -2374,8 +2309,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/设定路径.json",
-      "bytes": 248,
-      "sha256": "1c3bd4fad14ad7ec236e36583d6d9060a88c3a40e798c7f1adde38cd7dbc8255"
+      "sha256": "1c3bd4fad14ad7ec236e36583d6d9060a88c3a40e798c7f1adde38cd7dbc8255",
+      "bytes": 248
     },
     {
       "path": "tsconfig.json",
@@ -2414,106 +2349,6 @@
     }
   ],
   "externalAssets": [
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/10-恕瑞玛.webp",
-      "sha256": "c93e2316009b731fdd3b8d1e5d4b653b7e6b6b0fbf4088a76db0a87bb6e607d4",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/10-%E6%81%95%E7%91%9E%E7%8E%9B.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/11-以绪塔尔.webp",
-      "sha256": "dd0e9a20797d01ec46d10afc96b4e9c63f3f600b763f5e4fc932e2f9c89f8bf5",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/11-%E4%BB%A5%E7%BB%AA%E5%A1%94%E5%B0%94.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/12-巨神峰.webp",
-      "sha256": "f95a4991c88387b9d72586cb70ded7c0c6a6507465c23db1e8509582d816c8e2",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/12-%E5%B7%A8%E7%A5%9E%E5%B3%B0.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/13-暗影岛.webp",
-      "sha256": "30246ae95d8851cf22c88cad9a3ccae5e8a5f656f4fb4e5e7de193e4deccb866",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/13-%E6%9A%97%E5%BD%B1%E5%B2%9B.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/00-世界总图.webp",
-      "sha256": "00ad610ce46c9f5a549e602e21c1875a2ffa7f23922d24a8000aaa08e9ed4d27",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/00-%E4%B8%96%E7%95%8C%E6%80%BB%E5%9B%BE.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/01-瓦罗兰市.webp",
-      "sha256": "bb3fc25d7570c2c692cf918793dc803942841c978acd3187ce349c39e12f7072",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/01-%E7%93%A6%E7%BD%97%E5%85%B0%E5%B8%82.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/02-诺克斯维加斯.webp",
-      "sha256": "ddba0196916c4dbfed90d15d38d769739065d8e7ce7a9d1266d38857a80421ad",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/02-%E8%AF%BA%E5%85%8B%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/03-远古召唤师峡谷.webp",
-      "sha256": "a6c1e64ad55ed85211ebefb200a029c2a8c0ecb87ef2af09578a454b53406abe",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/03-%E8%BF%9C%E5%8F%A4%E5%8F%AC%E5%94%A4%E5%B8%88%E5%B3%A1%E8%B0%B7.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/04-德玛西亚.webp",
-      "sha256": "b2ea6671d97b545385634dbe86af6a3be12efda6ef436042cc0cf9895f5aa6f2",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/04-%E5%BE%B7%E7%8E%9B%E8%A5%BF%E4%BA%9A.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/05-诺克萨斯.webp",
-      "sha256": "06c11c5e5a693cc284e4281696ad572ca4b1be3ad3651bf9c63f44c371b16968",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/05-%E8%AF%BA%E5%85%8B%E8%90%A8%E6%96%AF.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/06-弗雷尔卓德.webp",
-      "sha256": "413167dbf5f148a75caac945ed8cac70f0346cdbe954dcd1faa5cf531852c831",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/06-%E5%BC%97%E9%9B%B7%E5%B0%94%E5%8D%93%E5%BE%B7.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/07-皮尔特沃夫与祖安.webp",
-      "sha256": "d9d64c372a939c46bc351f6815b12e33a5a684831dc9427ef05d16902a354c9e",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/07-%E7%9A%AE%E5%B0%94%E7%89%B9%E6%B2%83%E5%A4%AB%E4%B8%8E%E7%A5%96%E5%AE%89.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/08-艾欧尼亚.webp",
-      "sha256": "2d25ec5aeaabc43465a3f3052b1416ee60c755eb6d09a4b5cf2bca4ef9512fb7",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/08-%E8%89%BE%E6%AC%A7%E5%B0%BC%E4%BA%9A.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/09-比尔吉沃特.webp",
-      "sha256": "c754b9c9565b388d57bc204a9749fd9ae42b86342febb076cd041a818bd4ba03",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/09-%E6%AF%94%E5%B0%94%E5%90%89%E6%B2%83%E7%89%B9.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/14-1-班德尔城奇境.webp",
-      "sha256": "f7bf611bfe06cd75fc927448a09b0900a8226cf277e836d41296ebc774a64626",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/14-1-%E7%8F%AD%E5%BE%B7%E5%B0%94%E5%9F%8E%E5%A5%87%E5%A2%83.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/14-2-远洋东大陆航线节点.webp",
-      "sha256": "655c879f85891a3330e5f6409b6091bed6949279fac065c04bc6a5132fafc362",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/14-2-%E8%BF%9C%E6%B4%8B%E4%B8%9C%E5%A4%A7%E9%99%86%E8%88%AA%E7%BA%BF%E8%8A%82%E7%82%B9.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-1-星陨梦境域.webp",
-      "sha256": "f3465b49d5f229c8e351db0681fe5fea159995f85d9fbb8dae3eaff7768af558",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-1-%E6%98%9F%E9%99%A8%E6%A2%A6%E5%A2%83%E5%9F%9F.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-2-精神界梦魇与绽灵神域.webp",
-      "sha256": "bef1491c4d6d691c9fa9d8db6d75c108555723026c7c83fe29ce4a6bb87cbc6f",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-2-%E7%B2%BE%E7%A5%9E%E7%95%8C%E6%A2%A6%E9%AD%87%E4%B8%8E%E7%BB%BD%E7%81%B5%E7%A5%9E%E5%9F%9F.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-3-暗星奇点裂隙域.webp",
-      "sha256": "e288cfa56928f168ced247afb8beeb151248bea15c328ea6a4383f22d4872898",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-3-%E6%9A%97%E6%98%9F%E5%A5%87%E7%82%B9%E8%A3%82%E9%9A%99%E5%9F%9F.webp"
-    },
-    {
-      "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-4-虚空深渊蚀界带.webp",
-      "sha256": "798fb9b96a51e30a13f62783cc76395b12f783aef71d07b12a2cacf5f3af1869",
-      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-4-%E8%99%9A%E7%A9%BA%E6%B7%B1%E6%B8%8A%E8%9A%80%E7%95%8C%E5%B8%A6.webp"
-    },
     {
       "path": "src/瓦罗兰/文档/角色头像/次要角色/阿克尚/原皮.png",
       "sha256": "f6565cd55bc41ca59cc4e02ced8bccab56a7b6d4cc3ee49261b724a5797358e6",
@@ -3773,6 +3608,106 @@
       "path": "src/瓦罗兰/文档/角色头像/主要角色/佐伊/星之守护者.png",
       "sha256": "9607d84491487b7687f1d541a68b6ec62a8d983d86de24dcadf24ae858e04dbf",
       "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E6%96%87%E6%A1%A3/%E8%A7%92%E8%89%B2%E5%A4%B4%E5%83%8F/%E4%B8%BB%E8%A6%81%E8%A7%92%E8%89%B2/%E4%BD%90%E4%BC%8A/%E6%98%9F%E4%B9%8B%E5%AE%88%E6%8A%A4%E8%80%85.png"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/10-恕瑞玛.webp",
+      "sha256": "c93e2316009b731fdd3b8d1e5d4b653b7e6b6b0fbf4088a76db0a87bb6e607d4",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/10-%E6%81%95%E7%91%9E%E7%8E%9B.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/11-以绪塔尔.webp",
+      "sha256": "dd0e9a20797d01ec46d10afc96b4e9c63f3f600b763f5e4fc932e2f9c89f8bf5",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/11-%E4%BB%A5%E7%BB%AA%E5%A1%94%E5%B0%94.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/12-巨神峰.webp",
+      "sha256": "f95a4991c88387b9d72586cb70ded7c0c6a6507465c23db1e8509582d816c8e2",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/12-%E5%B7%A8%E7%A5%9E%E5%B3%B0.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/13-暗影岛.webp",
+      "sha256": "30246ae95d8851cf22c88cad9a3ccae5e8a5f656f4fb4e5e7de193e4deccb866",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/13-%E6%9A%97%E5%BD%B1%E5%B2%9B.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/00-世界总图.webp",
+      "sha256": "00ad610ce46c9f5a549e602e21c1875a2ffa7f23922d24a8000aaa08e9ed4d27",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/00-%E4%B8%96%E7%95%8C%E6%80%BB%E5%9B%BE.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/01-瓦罗兰市.webp",
+      "sha256": "bb3fc25d7570c2c692cf918793dc803942841c978acd3187ce349c39e12f7072",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/01-%E7%93%A6%E7%BD%97%E5%85%B0%E5%B8%82.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/02-诺克斯维加斯.webp",
+      "sha256": "ddba0196916c4dbfed90d15d38d769739065d8e7ce7a9d1266d38857a80421ad",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/02-%E8%AF%BA%E5%85%8B%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/03-远古召唤师峡谷.webp",
+      "sha256": "a6c1e64ad55ed85211ebefb200a029c2a8c0ecb87ef2af09578a454b53406abe",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/03-%E8%BF%9C%E5%8F%A4%E5%8F%AC%E5%94%A4%E5%B8%88%E5%B3%A1%E8%B0%B7.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/04-德玛西亚.webp",
+      "sha256": "b2ea6671d97b545385634dbe86af6a3be12efda6ef436042cc0cf9895f5aa6f2",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/04-%E5%BE%B7%E7%8E%9B%E8%A5%BF%E4%BA%9A.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/05-诺克萨斯.webp",
+      "sha256": "06c11c5e5a693cc284e4281696ad572ca4b1be3ad3651bf9c63f44c371b16968",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/05-%E8%AF%BA%E5%85%8B%E8%90%A8%E6%96%AF.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/06-弗雷尔卓德.webp",
+      "sha256": "413167dbf5f148a75caac945ed8cac70f0346cdbe954dcd1faa5cf531852c831",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/06-%E5%BC%97%E9%9B%B7%E5%B0%94%E5%8D%93%E5%BE%B7.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/07-皮尔特沃夫与祖安.webp",
+      "sha256": "d9d64c372a939c46bc351f6815b12e33a5a684831dc9427ef05d16902a354c9e",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/07-%E7%9A%AE%E5%B0%94%E7%89%B9%E6%B2%83%E5%A4%AB%E4%B8%8E%E7%A5%96%E5%AE%89.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/08-艾欧尼亚.webp",
+      "sha256": "2d25ec5aeaabc43465a3f3052b1416ee60c755eb6d09a4b5cf2bca4ef9512fb7",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/08-%E8%89%BE%E6%AC%A7%E5%B0%BC%E4%BA%9A.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/09-比尔吉沃特.webp",
+      "sha256": "c754b9c9565b388d57bc204a9749fd9ae42b86342febb076cd041a818bd4ba03",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/09-%E6%AF%94%E5%B0%94%E5%90%89%E6%B2%83%E7%89%B9.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/14-1-班德尔城奇境.webp",
+      "sha256": "f7bf611bfe06cd75fc927448a09b0900a8226cf277e836d41296ebc774a64626",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/14-1-%E7%8F%AD%E5%BE%B7%E5%B0%94%E5%9F%8E%E5%A5%87%E5%A2%83.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/14-2-远洋东大陆航线节点.webp",
+      "sha256": "655c879f85891a3330e5f6409b6091bed6949279fac065c04bc6a5132fafc362",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/14-2-%E8%BF%9C%E6%B4%8B%E4%B8%9C%E5%A4%A7%E9%99%86%E8%88%AA%E7%BA%BF%E8%8A%82%E7%82%B9.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-1-星陨梦境域.webp",
+      "sha256": "f3465b49d5f229c8e351db0681fe5fea159995f85d9fbb8dae3eaff7768af558",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-1-%E6%98%9F%E9%99%A8%E6%A2%A6%E5%A2%83%E5%9F%9F.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-2-精神界梦魇与绽灵神域.webp",
+      "sha256": "bef1491c4d6d691c9fa9d8db6d75c108555723026c7c83fe29ce4a6bb87cbc6f",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-2-%E7%B2%BE%E7%A5%9E%E7%95%8C%E6%A2%A6%E9%AD%87%E4%B8%8E%E7%BB%BD%E7%81%B5%E7%A5%9E%E5%9F%9F.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-3-暗星奇点裂隙域.webp",
+      "sha256": "e288cfa56928f168ced247afb8beeb151248bea15c328ea6a4383f22d4872898",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-3-%E6%9A%97%E6%98%9F%E5%A5%87%E7%82%B9%E8%A3%82%E9%9A%99%E5%9F%9F.webp"
+    },
+    {
+      "path": "src/瓦罗兰/界面/桌面端/assets/maps/15-4-虚空深渊蚀界带.webp",
+      "sha256": "798fb9b96a51e30a13f62783cc76395b12f783aef71d07b12a2cacf5f3af1869",
+      "url": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/assets/maps/15-4-%E8%99%9A%E7%A9%BA%E6%B7%B1%E6%B8%8A%E8%9A%80%E7%95%8C%E5%B8%A6.webp"
     }
   ]
 }

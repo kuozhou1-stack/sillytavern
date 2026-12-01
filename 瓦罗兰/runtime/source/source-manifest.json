@@ -1248,6 +1248,46 @@
       "bytes": 12975
     },
     {
+      "path": "src/瓦罗兰/测试/修复宿主.cjs",
+      "sha256": "db8e9bab3263fa312d8f20b176e1a9ad6649b3be50ffacedacb38b72b8a98c1a",
+      "bytes": 16765
+    },
+    {
+      "path": "src/瓦罗兰/测试/卡内发送适配.spec.cjs",
+      "sha256": "59cf3319eab5656529a1bb542b0f06fa8451e1fb19ca3ab9fb17631a1d4cc1c1",
+      "bytes": 26531
+    },
+    {
+      "path": "src/瓦罗兰/测试/双API流程.spec.cjs",
+      "sha256": "aa9bbd16afcd74d78e4d5db397cd7a31edec23adaab9ea0e28c85643138c8fbd",
+      "bytes": 239386
+    },
+    {
+      "path": "src/瓦罗兰/测试/同层后续业务重放.spec.cjs",
+      "sha256": "92c19a486dd404a9a333d0e2e7612c64fb11d367a4d58575b6814a72ab8bfc46",
+      "bytes": 8352
+    },
+    {
+      "path": "src/瓦罗兰/测试/夹具/外置设定.cjs",
+      "sha256": "17485a4b828a62df00d8b1bb28470669ceac5ec3f0889b715ce2ff29154bfb87",
+      "bytes": 782
+    },
+    {
+      "path": "src/瓦罗兰/测试/正文API与独立预设.spec.cjs",
+      "sha256": "4766fbe84343ebace9d644e5b4e433a8108b3de4dcc24763c4ef0e67a23abd3f",
+      "bytes": 9353
+    },
+    {
+      "path": "src/瓦罗兰/测试/生活更新夹具.cjs",
+      "sha256": "c5618127467d574847af4771a1857bfa21e5413fed7bacebdd651aa88f7158c3",
+      "bytes": 1135
+    },
+    {
+      "path": "src/瓦罗兰/测试/结构化回包夹具.cjs",
+      "sha256": "60005dba4dd46a8361d2d3409c0fafafc21ae3d96d48797361ef411adbaded7b",
+      "bytes": 1660
+    },
+    {
       "path": "src/瓦罗兰/界面/character-management.ts",
       "sha256": "e5d67f61baa876ab9f45fb707e481abe4b62b79507054ee75f6863e8c72afdec",
       "bytes": 2085
@@ -2029,8 +2069,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/response.ts",
-      "sha256": "97bd55c77016b428134a39d0f9856d429d34c42d3ba4bcecc6f3ceecad5f4996",
-      "bytes": 24338
+      "sha256": "cb242a65f88b65f930afce33b75277bfc592335144844701565427401cd38a0d",
+      "bytes": 24348
     },
     {
       "path": "src/瓦罗兰/运行/generation/world-info-source.js",
@@ -2209,8 +2249,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/story-backup.ts",
-      "sha256": "6c22ca77bee0478fee48595a0281f542f80981239d4cce38835cc1e2ac015148",
-      "bytes": 5173
+      "sha256": "4b326cec0a8cc90f512c8bda692f5b0e1f84cab6dd6018fa8351867bf1628ab7",
+      "bytes": 5943
     },
     {
       "path": "src/瓦罗兰/运行/tasks.ts",

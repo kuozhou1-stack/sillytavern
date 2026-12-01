@@ -1944,8 +1944,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/commissions.ts",
-      "sha256": "cf5d9d464c627684bda81cc51fd67c0ed5876f9da676a0eb2dbea49dada2f6f1",
-      "bytes": 2422
+      "sha256": "3ae254dfc9a5493101f2ce3b65f6fe225368a36b81ddb8dee13a3d5d5887819f",
+      "bytes": 2537
     },
     {
       "path": "src/瓦罗兰/运行/commit-replay.ts",
@@ -2019,8 +2019,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/preset.ts",
-      "sha256": "4f3c428090403bf6e8197f75e8bfa78acb05fd4512d397a6a4cf581fefa21059",
-      "bytes": 9832
+      "sha256": "2dabddf569ce1dde9ae17e6293aed6d5dc5ef1295744e1c0460fbb74cd0f47ab",
+      "bytes": 10154
     },
     {
       "path": "src/瓦罗兰/运行/generation/provider-error.ts",

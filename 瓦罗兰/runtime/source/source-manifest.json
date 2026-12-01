@@ -1254,13 +1254,13 @@
     },
     {
       "path": "src/瓦罗兰/测试/卡内发送适配.spec.cjs",
-      "sha256": "9f5fca10888256307e5b38ccbba837cee0871e2093b92e1aba54215dcd158397",
-      "bytes": 25678
+      "sha256": "9da1706bb4c44a202272029db51bcec730687c88df5ea96015e49bfff2a1e1ee",
+      "bytes": 27680
     },
     {
       "path": "src/瓦罗兰/测试/双API流程.spec.cjs",
-      "sha256": "aa9bbd16afcd74d78e4d5db397cd7a31edec23adaab9ea0e28c85643138c8fbd",
-      "bytes": 239386
+      "sha256": "6054048bc513045ba61c8b46f70d81c3c64fed5b1ebcecbe009779a3e4f48e4c",
+      "bytes": 239748
     },
     {
       "path": "src/瓦罗兰/测试/同层后续业务重放.spec.cjs",
@@ -1274,8 +1274,8 @@
     },
     {
       "path": "src/瓦罗兰/测试/正文API与独立预设.spec.cjs",
-      "sha256": "4766fbe84343ebace9d644e5b4e433a8108b3de4dcc24763c4ef0e67a23abd3f",
-      "bytes": 9353
+      "sha256": "33538a58503aad59ebe2762696f125ad4f03bfceb5ecfbe5dd226965a4e4f785",
+      "bytes": 9694
     },
     {
       "path": "src/瓦罗兰/测试/生活更新夹具.cjs",
@@ -2044,8 +2044,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/index.ts",
-      "sha256": "c60fe0d8e3e6eb7bba21b723507e00ff2e3e36ecd95f35099dcfc799c0da8bf4",
-      "bytes": 2975
+      "sha256": "e64c54ac4ef49e1b70c36ae7adb83fa65abab78d14d72f71c6a3d5345c3b859c",
+      "bytes": 3625
     },
     {
       "path": "src/瓦罗兰/运行/generation/native.ts",
@@ -2069,8 +2069,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/response.ts",
-      "sha256": "97bd55c77016b428134a39d0f9856d429d34c42d3ba4bcecc6f3ceecad5f4996",
-      "bytes": 24338
+      "sha256": "7089af8924e9318dfc4ffa4b6a506f9c123109d2c47f10f219e5a7402af538d9",
+      "bytes": 26158
     },
     {
       "path": "src/瓦罗兰/运行/generation/world-info-source.js",
@@ -2089,13 +2089,13 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "bb6df92b3a6ada59919ce40a0739ce85f595e2ba1846656ae23ea6d6e3b38db0",
-      "bytes": 201942
+      "sha256": "ea1672a8a325d4eefc278b88ea6f2aab3b8bc3b153c46a89597dad61436d0bb3",
+      "bytes": 201859
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",
-      "sha256": "7168bfb6faf5bcfea14b6de11acef881414c41a54c3e95111130b869e25e418d",
-      "bytes": 38132
+      "sha256": "0f5b986e0c1fa45bcb26dc2b1ae986575aa640d59e8d36e22e2447aed608e8b8",
+      "bytes": 38127
     },
     {
       "path": "src/瓦罗兰/运行/map.ts",

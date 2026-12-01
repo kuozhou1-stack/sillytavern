@@ -1,9 +1,9 @@
 {
   "title": "瓦洛兰",
   "version": "0.7.0",
-  "revision": "0.7.0-valoran-ui-roster-20261201",
-  "updatedAt": "2026-12-01T06:06:35.500Z",
-  "runtimeCommit": "d2a72ec150e09567a28a4bb1794656918181c884",
+  "revision": "0.7.0-valoran-android-20261202",
+  "updatedAt": "2026-12-01T21:35:34.322Z",
+  "runtimeCommit": "63185cf2b8070c8f52aa739a70a767c696b626a4",
   "dataCommit": "614c22e87350beb7b20c2d352d5805d055bac1b0",
   "catalogUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/614c22e87350beb7b20c2d352d5805d055bac1b0/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%A7%92%E8%89%B2%E8%B5%84%E6%BA%90/index.json",
   "scripts": [
@@ -13,47 +13,47 @@
       "path": "瓦罗兰/runtime/脚本/变量结构/index.js",
       "sha256": "6100ae9588dcc51aa2a30205d7b3a0b3220b29e406d07cc815e91e2e14361f5d",
       "bytes": 82466,
-      "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E5%8F%98%E9%87%8F%E7%BB%93%E6%9E%84/index.js",
-      "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E5%8F%98%E9%87%8F%E7%BB%93%E6%9E%84/index.js"
+      "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E5%8F%98%E9%87%8F%E7%BB%93%E6%9E%84/index.js",
+      "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E5%8F%98%E9%87%8F%E7%BB%93%E6%9E%84/index.js"
     },
     {
       "id": "a62df6e7-9f9c-49ea-a760-d85b95a1104e",
       "name": "瓦洛兰·辅助API",
       "path": "瓦罗兰/runtime/脚本/辅助API/index.js",
-      "sha256": "41aa1e69f659a1dab21876ea3a616b6a2ba63901c6fd442888ddd7164ebb6cd3",
-      "bytes": 546889,
-      "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E8%BE%85%E5%8A%A9API/index.js",
-      "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E8%BE%85%E5%8A%A9API/index.js"
+      "sha256": "4e6988e9be862b67eb9bd2f319127ded757101bb7a7d0dd488de50e27d80961c",
+      "bytes": 558064,
+      "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E8%BE%85%E5%8A%A9API/index.js",
+      "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E8%BE%85%E5%8A%A9API/index.js"
     },
     {
       "id": "30b74d98-2ca6-477c-85af-7feb6ad21a36",
       "name": "瓦洛兰·流式同层",
       "path": "瓦罗兰/runtime/脚本/流式同层/index.js",
-      "sha256": "551829bff41b466f97e859576f5c07b3a3d1ad27a2c6f8a5678cc34295123582",
-      "bytes": 1484666,
-      "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E6%B5%81%E5%BC%8F%E5%90%8C%E5%B1%82/index.js",
-      "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E6%B5%81%E5%BC%8F%E5%90%8C%E5%B1%82/index.js"
+      "sha256": "f466186092a0e5e7cc9d2753b477c2d084486e74882298fde0d15437cf122b8f",
+      "bytes": 1486059,
+      "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E6%B5%81%E5%BC%8F%E5%90%8C%E5%B1%82/index.js",
+      "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E8%84%9A%E6%9C%AC/%E6%B5%81%E5%BC%8F%E5%90%8C%E5%B1%82/index.js"
     }
   ],
   "frontend": {
     "path": "瓦罗兰/runtime/界面/桌面端/index.html",
-    "sha256": "2d42e6650a3054edbf123502c4b86f83a5b9132974dc266b30d53ae2a2e24826",
-    "bytes": 1443292,
-    "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/index.html",
-    "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/index.html"
+    "sha256": "02d61ca9a36a4bce35d1a8ce818f561d3b687aa114ac8665f8d1545bb0bf6c54",
+    "bytes": 1444778,
+    "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/index.html",
+    "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/%E7%95%8C%E9%9D%A2/%E6%A1%8C%E9%9D%A2%E7%AB%AF/index.html"
   },
   "source": {
     "path": "瓦罗兰/runtime/source/source.tar.gz",
-    "sha256": "ad048ec3c595b80c614e610f2d8d2d81f99669fd6ff9bd0fedc9e15e82ea5a8b",
-    "bytes": 2512160,
-    "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/source/source.tar.gz",
-    "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/source/source.tar.gz"
+    "sha256": "e4cdeef68ccd1ad328474a0d2c9230fed20f2406f75a669e2408007bc3e53db9",
+    "bytes": 2457851,
+    "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/source/source.tar.gz",
+    "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/source/source.tar.gz"
   },
   "sourceNotice": {
     "path": "瓦罗兰/runtime/source/README.md",
     "sha256": "a27506d11b62fa95f4faaacb9bd80897a911f87139beb97ece54378dbbb5e262",
     "bytes": 2755,
-    "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/source/README.md",
-    "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/d2a72ec150e09567a28a4bb1794656918181c884/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/source/README.md"
+    "url": "https://cdn.jsdelivr.net/gh/kuozhou1-stack/sillytavern@63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/source/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/kuozhou1-stack/sillytavern/63185cf2b8070c8f52aa739a70a767c696b626a4/%E7%93%A6%E7%BD%97%E5%85%B0/runtime/source/README.md"
   }
 }

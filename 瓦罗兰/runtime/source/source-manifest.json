@@ -1254,8 +1254,8 @@
     },
     {
       "path": "src/瓦罗兰/测试/卡内发送适配.spec.cjs",
-      "sha256": "59cf3319eab5656529a1bb542b0f06fa8451e1fb19ca3ab9fb17631a1d4cc1c1",
-      "bytes": 26531
+      "sha256": "a350d9061d6d1abf3ea24ddea7d38dafcdafda2b74a264dec24c80c9d88d9664",
+      "bytes": 28822
     },
     {
       "path": "src/瓦罗兰/测试/双API流程.spec.cjs",
@@ -2069,8 +2069,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/response.ts",
-      "sha256": "cb242a65f88b65f930afce33b75277bfc592335144844701565427401cd38a0d",
-      "bytes": 24348
+      "sha256": "95e4a297892240c5ae6ef9fcf1f759a0484c240287c3d31ef4098ec5c539fc08",
+      "bytes": 25988
     },
     {
       "path": "src/瓦罗兰/运行/generation/world-info-source.js",

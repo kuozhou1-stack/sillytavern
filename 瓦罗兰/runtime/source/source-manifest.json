@@ -1259,8 +1259,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/App.vue",
-      "sha256": "406af7b29584a1605c7bb5b3879362ca939dbcce475f46af6ea54788857c88ba",
-      "bytes": 37908
+      "sha256": "ccdb1e78ed0bf1ae644fae7cfed2982041432e79d6e98c74830a9089b08e364a",
+      "bytes": 38115
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/RecordDetails.vue",
@@ -1369,8 +1369,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/chat/ComposerNotification.vue",
-      "sha256": "896233ddad90946389a675d06566cfa57eac52a29bb8f486c58bfb2d0918bc42",
-      "bytes": 11233
+      "sha256": "caea2dcb404b3c6233fd5436d0461ea45cabb5ab3ab1b0bda76fcc54b959837a",
+      "bytes": 11839
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/chat/CreationReceipt.vue",
@@ -1674,8 +1674,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/shared/VariableStatusBar.vue",
-      "sha256": "ea99f9f9952aa43b189a371be57b5c48bca62ff169b87186321d52cedce29fd0",
-      "bytes": 7521
+      "sha256": "bca3b18680b64fe80cebf0260515837520a480ad76ae0e0d24f83085a8edc60b",
+      "bytes": 7559
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/components/system/SystemDataDrawer.vue",
@@ -1799,8 +1799,8 @@
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/message-frame.ts",
-      "sha256": "4b47c5f0ded77bde2c210e2697f4b5fe023f790a7fb2d7b4aa82ae54f48d1235",
-      "bytes": 6478
+      "sha256": "d16851827f20820af4338c733720068fae01ceb8422efae7c382b956e64e2941",
+      "bytes": 7145
     },
     {
       "path": "src/瓦罗兰/界面/桌面端/utils/minor-records.ts",
@@ -1854,13 +1854,13 @@
     },
     {
       "path": "src/瓦罗兰/脚本/流式同层/index.ts",
-      "sha256": "7791dde08504962cef900a4d692da7a1f1360c3371a18850352ac31580ef7705",
-      "bytes": 8034
+      "sha256": "940b1509377d2ae221f7709d55453ce87ee8b1fcac09f4bcb157702abcb43c53",
+      "bytes": 8151
     },
     {
       "path": "src/瓦罗兰/脚本/流式同层/native-controls.ts",
-      "sha256": "a55940853fd4fb72b53da5510e6a0333bca42388cccc757657253bd2269b21a0",
-      "bytes": 8888
+      "sha256": "34a52ccc5a6dc54de17b55f974642bf4bb9ec8ca7cf4893c4b2a779d4d0ca639",
+      "bytes": 5354
     },
     {
       "path": "src/瓦罗兰/脚本/辅助API/index.ts",
@@ -2009,23 +2009,23 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/native-story.ts",
-      "sha256": "28e806dd1623d79d940a4ab0aa4288a20b3b68aa4dc52b097267f83872246b1e",
-      "bytes": 9726
+      "sha256": "d96e916b319b900466e45f06411b39d17432c6582b634900420c598d9242ef0b",
+      "bytes": 21457
     },
     {
       "path": "src/瓦罗兰/运行/generation/native.ts",
-      "sha256": "ddadc577a65baed14cac40c68c9625beb8604813b1c5051a9d3ba438baf7130b",
-      "bytes": 1752
+      "sha256": "0b1d338e03f78cbe7b2fd291b6ff3446fbecaba8ba2e6d530798d89755965b72",
+      "bytes": 1834
     },
     {
       "path": "src/瓦罗兰/运行/generation/preset-native.js",
-      "sha256": "7ddd7ff22021d7aa0d896cc79563b12fd9cdceb36e92f691c3752abdd8d4cbfb",
-      "bytes": 33232
+      "sha256": "fc815147c3b49c2adb75b39d561ea565c961a3e5b65f989a7082cb611594983f",
+      "bytes": 33292
     },
     {
       "path": "src/瓦罗兰/运行/generation/preset.ts",
-      "sha256": "e54c04ac03c0c2af795b9065f2b607fe67a101bf2ca4e11012710a126f1c6b51",
-      "bytes": 10457
+      "sha256": "46e1bb6da39b82700fe11a0c7fe26b14feac041c33d3b013266f9927831c7a86",
+      "bytes": 10690
     },
     {
       "path": "src/瓦罗兰/运行/generation/provider-error.ts",
@@ -2039,13 +2039,13 @@
     },
     {
       "path": "src/瓦罗兰/运行/generation/response.ts",
-      "sha256": "cb898e8bf85306298e088f56c65752cf5e6f2cd67eb98d0998bb41a34db86cf2",
-      "bytes": 33577
+      "sha256": "50e147df5976f449543603a1b5c786948c2eb5a995a9afa67b25fa90b1d1deb9",
+      "bytes": 34254
     },
     {
       "path": "src/瓦罗兰/运行/generation/world-info-source.js",
-      "sha256": "31741920ecd68525a5acbdf0793bdd438c21d9856f256e033987200803400f2f",
-      "bytes": 71552
+      "sha256": "d885c8d67fe9404a53538a5894231dc60433dd2af8ddfaf8937be1c636bc3290",
+      "bytes": 71770
     },
     {
       "path": "src/瓦罗兰/运行/generation/world-info.ts",
@@ -2059,8 +2059,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/host.ts",
-      "sha256": "86f2f670143fa4fbe60510678dac447e0c561ba227e18b0a04beaf95b07e5310",
-      "bytes": 207741
+      "sha256": "254c5da25154a7af831dd8fdd84d62eef46d682126bded614eaae92f2f88d33d",
+      "bytes": 213857
     },
     {
       "path": "src/瓦罗兰/运行/knowledge-context.ts",
@@ -2074,8 +2074,8 @@
     },
     {
       "path": "src/瓦罗兰/运行/message-protocol.ts",
-      "sha256": "691852af5c1a2a38fc15ec356e232d46aa160e1baf7b75d3b1f158ab8e65c67d",
-      "bytes": 20958
+      "sha256": "fae6e678427c00f07bf69ded7162a32b48d320abbcd01a4f85da23f2d6d5132d",
+      "bytes": 23567
     },
     {
       "path": "src/瓦罗兰/运行/model-fields.ts",
@@ -2239,13 +2239,13 @@
     },
     {
       "path": "src/瓦罗兰/运行/update-tasks.ts",
-      "sha256": "3b056e6e23135fc515a701d22829136f35ad301b1983d376b8697f0f1ec70b5a",
-      "bytes": 9084
+      "sha256": "20662eac4e02cb395d6229d1426136602041210b6ef030527ddea4172c9259c6",
+      "bytes": 9366
     },
     {
       "path": "src/瓦罗兰/运行/variable-changes.ts",
-      "sha256": "40627494c624b5fc64d1f8c6cc95c884488cb728669db528e3c54888a433f356",
-      "bytes": 9559
+      "sha256": "9582d86256230db06bdef5cb78cb4f70878f9fe32fdef55f2cdc455fa53a2361",
+      "bytes": 9699
     },
     {
       "path": "src/瓦罗兰/运行/variable-inspector.ts",
